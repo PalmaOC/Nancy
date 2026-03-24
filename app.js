@@ -1,33 +1,30 @@
-// Bulletstar.nl – Landing page interactions
+// Baddie.nl – Landing page interactions
 
 // ── Nav scroll effect ──────────────────────────────────────
 const nav = document.querySelector('.nav');
 
 window.addEventListener('scroll', () => {
   nav.style.borderBottomColor = window.scrollY > 10
-    ? 'rgba(201,162,39,.25)'
-    : 'rgba(42,42,42,1)';
+    ? 'rgba(255, 45, 138, 0.25)'
+    : 'rgba(180, 92, 255, 0.2)';
 }, { passive: true });
 
 // ── Smooth reveal on scroll ────────────────────────────────
 const revealEls = document.querySelectorAll(
-  '.feature-card, .step, .faction-card, .testimonial, .screenshot-card'
+  '.feature-card, .step, .slot-card, .vip-card, .review-card'
 );
 
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
+      entry.target.classList.add('revealed');
       observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.1 });
 
 revealEls.forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(24px)';
-  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  el.classList.add('reveal-ready');
   observer.observe(el);
 });
 
@@ -36,7 +33,6 @@ function handleRegister(e) {
   e.preventDefault();
 
   const btn = e.target.querySelector('button[type="submit"]');
-  const originalText = btn.textContent;
 
   btn.disabled = true;
   btn.textContent = 'Account aanmaken...';
@@ -44,8 +40,8 @@ function handleRegister(e) {
 
   // Simulate async – replace with real API call
   setTimeout(() => {
-    btn.textContent = '✓ Welkom bij Bulletstar!';
-    btn.style.background = '#27ae60';
+    btn.textContent = '✓ Welkom bij Baddie.nl! 💅';
+    btn.style.background = 'linear-gradient(135deg, #27ae60, #1e8449)';
     btn.style.borderColor = '#27ae60';
     btn.style.opacity = '1';
 
@@ -64,25 +60,32 @@ const countObserver = new IntersectionObserver((entries) => {
 
     const el = entry.target;
     const raw = el.textContent;
-    const match = raw.match(/[\d.]+/);
+    // Match digits and optional dot (e.g. "94.800" or "2.4")
+    const match = raw.match(/[\d,.]+/);
     if (!match) return;
 
-    const target = parseFloat(match[0].replace('.', ''));
-    const suffix = raw.replace(/[\d.]+/, '');
-    const isK = raw.includes('.');
+    const numStr = match[0].replace(',', '.');
+    const target = parseFloat(numStr.replace(/\./g, numStr.split('.').length > 2 ? '' : '.'));
+    const suffix = raw.replace(/[\d,.]+/, '');
+    const hasDecimal = numStr.split('.').length === 2 && numStr.split('.')[1].length <= 1;
+    const hasDotThousands = numStr.includes('.') && numStr.split('.')[1].length === 3;
     const duration = 1800;
     const start = performance.now();
 
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      const value = Math.floor(eased * target);
 
-      if (isK) {
-        el.textContent = (value / 1000).toFixed(1).replace('.', '.') + suffix;
+      let value;
+      if (hasDecimal && !hasDotThousands) {
+        value = (eased * target).toFixed(1);
+      } else if (hasDotThousands) {
+        value = Math.floor(eased * parseFloat(numStr.replace('.', ''))).toLocaleString('nl-NL');
       } else {
-        el.textContent = value.toLocaleString('nl-NL') + suffix;
+        value = Math.floor(eased * target).toLocaleString('nl-NL');
       }
+
+      el.textContent = value + suffix;
 
       if (progress < 1) requestAnimationFrame(tick);
     };
@@ -93,3 +96,19 @@ const countObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 
 statNums.forEach(el => countObserver.observe(el));
+
+// ── Slot reel shimmer on hover ─────────────────────────────
+document.querySelectorAll('.slot-card').forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    const reels = card.querySelectorAll('.reel');
+    reels.forEach((reel, i) => {
+      setTimeout(() => {
+        reel.style.transition = 'background .2s';
+        reel.style.background = 'rgba(255, 45, 138, 0.12)';
+        setTimeout(() => {
+          reel.style.background = '';
+        }, 300);
+      }, i * 80);
+    });
+  });
+});
