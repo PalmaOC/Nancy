@@ -1,59 +1,49 @@
-// Bulletstar.nl – Landing page interactions
+// Nancy – Landing page interactions
 
-// ── Nav scroll effect ──────────────────────────────────────
-const nav = document.querySelector('.nav');
+// ── Nav scroll + mobile menu ───────────────────────────────
+const nav = document.getElementById('nav');
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
 
 window.addEventListener('scroll', () => {
   nav.style.borderBottomColor = window.scrollY > 10
-    ? 'rgba(201,162,39,.25)'
+    ? 'rgba(245,166,35,.2)'
     : 'rgba(42,42,42,1)';
 }, { passive: true });
 
-// ── Smooth reveal on scroll ────────────────────────────────
-const revealEls = document.querySelectorAll(
-  '.feature-card, .step, .faction-card, .testimonial, .screenshot-card'
-);
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.1 });
-
-revealEls.forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(24px)';
-  el.style.transition = 'opacity .5s ease, transform .5s ease';
-  observer.observe(el);
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
 });
 
-// ── Register form ──────────────────────────────────────────
-function handleRegister(e) {
-  e.preventDefault();
+// Close mobile menu on link click
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+});
 
-  const btn = e.target.querySelector('button[type="submit"]');
-  const originalText = btn.textContent;
+// ── Scroll reveal ──────────────────────────────────────────
+const revealEls = document.querySelectorAll(
+  '[data-reveal], .feature-card, .step, .crew-card, .testimonial, .preview-card'
+);
 
-  btn.disabled = true;
-  btn.textContent = 'Account aanmaken...';
-  btn.style.opacity = '.7';
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08 });
 
-  // Simulate async – replace with real API call
-  setTimeout(() => {
-    btn.textContent = '✓ Welkom bij Bulletstar!';
-    btn.style.background = '#27ae60';
-    btn.style.borderColor = '#27ae60';
-    btn.style.opacity = '1';
-
-    e.target.querySelectorAll('input').forEach(input => {
-      input.disabled = true;
-    });
-  }, 1200);
-}
+revealEls.forEach((el, i) => {
+  if (!el.hasAttribute('data-reveal')) {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = `opacity .55s ease ${i * 0.06}s, transform .55s ease ${i * 0.06}s`;
+  }
+  revealObserver.observe(el);
+});
 
 // ── Stat counter animation ─────────────────────────────────
 const statNums = document.querySelectorAll('.stat__num');
@@ -63,27 +53,19 @@ const countObserver = new IntersectionObserver((entries) => {
     if (!entry.isIntersecting) return;
 
     const el = entry.target;
-    const raw = el.textContent;
-    const match = raw.match(/[\d.]+/);
-    if (!match) return;
+    if (el.dataset.raw) return; // skip non-numeric like "24/7"
 
-    const target = parseFloat(match[0].replace('.', ''));
-    const suffix = raw.replace(/[\d.]+/, '');
-    const isK = raw.includes('.');
-    const duration = 1800;
+    const target = parseInt(el.dataset.target, 10);
+    if (!target) return;
+
+    const duration = 2000;
     const start = performance.now();
 
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
       const value = Math.floor(eased * target);
-
-      if (isK) {
-        el.textContent = (value / 1000).toFixed(1).replace('.', '.') + suffix;
-      } else {
-        el.textContent = value.toLocaleString('nl-NL') + suffix;
-      }
-
+      el.textContent = value.toLocaleString('nl-NL');
       if (progress < 1) requestAnimationFrame(tick);
     };
 
@@ -93,3 +75,21 @@ const countObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 
 statNums.forEach(el => countObserver.observe(el));
+
+// ── Register form ──────────────────────────────────────────
+function handleRegister(e) {
+  e.preventDefault();
+
+  const btn = e.target.querySelector('button[type="submit"]');
+  btn.disabled = true;
+  btn.textContent = 'Account aanmaken...';
+  btn.style.opacity = '.7';
+
+  setTimeout(() => {
+    btn.textContent = '✓ Welkom bij Nancy! Check je mail.';
+    btn.style.background = '#22c55e';
+    btn.style.borderColor = '#22c55e';
+    btn.style.opacity = '1';
+    e.target.querySelectorAll('input').forEach(input => { input.disabled = true; });
+  }, 1200);
+}

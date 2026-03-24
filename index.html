@@ -3,332 +3,477 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bulletstar.nl – De Nederlandse Maffia MMORPG</title>
-  <meta name="description" content="Bulletstar.nl – Bouw je criminele imperium op in het meest verslavende Nederlandse maffia MMORPG. Sluit je aan bij duizenden spelers. Gratis spelen." />
+  <title>Nancy – Het echte Nederlandse straatspel</title>
+  <meta name="description" content="Nancy – Bouw je crew op, beheers de straat en word de biggest boef van Nederland. Browser-based misdaadspel. Gratis spelen." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- NAV -->
-  <nav class="nav">
+  <nav class="nav" id="nav">
     <div class="nav__inner">
       <a href="#" class="nav__logo">
-        <span class="logo-star">★</span> Bulletstar
+        <span class="logo-icon">N</span>
+        <span class="logo-text">NANCY</span>
       </a>
       <ul class="nav__links">
-        <li><a href="#features">Features</a></li>
+        <li><a href="#features">Het spel</a></li>
         <li><a href="#hoe-het-werkt">Hoe het werkt</a></li>
-        <li><a href="#screenshots">Gameplay</a></li>
-        <li><a href="#factions">Facties</a></li>
+        <li><a href="#preview">Preview</a></li>
+        <li><a href="#crews">Crews</a></li>
       </ul>
-      <a href="#register" class="btn btn--nav">Speel Gratis</a>
+      <a href="#register" class="btn btn--nav">SPEEL GRATIS</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#features">Het spel</a>
+      <a href="#hoe-het-werkt">Hoe het werkt</a>
+      <a href="#preview">Preview</a>
+      <a href="#crews">Crews</a>
+      <a href="#register" class="btn btn--primary">SPEEL GRATIS</a>
     </div>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
-    <div class="hero__overlay"></div>
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--left"></div>
+      <div class="hero__glow hero__glow--right"></div>
+    </div>
     <div class="hero__content">
-      <div class="hero__badge">🇳🇱 NETHERLANDS #1 MAFIA MMORPG</div>
-      <h1 class="hero__title">Stijg op. <br /><span class="accent">Heers over</span> de straat.</h1>
+      <div class="hero__eyebrow">
+        <span class="eyebrow__dot"></span>
+        <span>🇳🇱 NEDERLAND'S GROOTSTE STRAATSPEL</span>
+        <span class="eyebrow__dot"></span>
+      </div>
+      <h1 class="hero__title">
+        Jij bent<br />
+        <em class="hero__gold">de volgende</em><br />
+        boef.
+      </h1>
       <p class="hero__sub">
-        Begin als een simpele loper in de Amsterdamse onderwereld.<br />
-        Bouw een crimineel imperium op, sluit allianties,<br />
-        verraad iedereen en laat jouw naam sidderen door heel Nederland.
+        Bouw je crew op. Deal op straat. Pak de macht.<br />
+        150.000+ spelers gingen je voor – maar de top is nog leeg.
       </p>
       <div class="hero__cta">
-        <a href="#register" class="btn btn--primary">Begin Nu – Gratis</a>
-        <a href="#hoe-het-werkt" class="btn btn--ghost">Hoe werkt het?</a>
+        <a href="#register" class="btn btn--primary btn--lg">BEGIN GRATIS →</a>
+        <a href="#hoe-het-werkt" class="btn btn--ghost btn--lg">Hoe werkt het?</a>
       </div>
       <div class="hero__stats">
         <div class="stat">
-          <span class="stat__num">12.400+</span>
-          <span class="stat__label">Actieve Spelers</span>
+          <span class="stat__num" data-target="150000">150.000</span>
+          <span class="stat__label">Registraties</span>
         </div>
+        <div class="stat__divider"></div>
         <div class="stat">
-          <span class="stat__num">350+</span>
-          <span class="stat__label">Actieve Families</span>
+          <span class="stat__num" data-target="8200">8.200</span>
+          <span class="stat__label">Actieve spelers</span>
         </div>
+        <div class="stat__divider"></div>
         <div class="stat">
-          <span class="stat__num">24/7</span>
+          <span class="stat__num" data-raw="24/7">24/7</span>
           <span class="stat__label">Online wereld</span>
         </div>
       </div>
     </div>
-    <div class="hero__scroll-hint">↓ Scroll verder</div>
+    <div class="hero__scroll">
+      <span>↓</span>
+    </div>
   </header>
 
-  <!-- TICKER -->
+  <!-- LIVE FEED TICKER -->
   <div class="ticker">
-    <div class="ticker__track">
-      <span>💀 Zandman_NL heeft Don Peppino geëlimineerd &nbsp;·&nbsp;</span>
-      <span>💰 Familie "De Mokum Wolves" veroverde Rotterdam &nbsp;·&nbsp;</span>
-      <span>🔫 Grootse heist: €4.800.000 buitgemaakt op Schiphol &nbsp;·&nbsp;</span>
-      <span>👑 ShadowKing bereikt rang "Don" &nbsp;·&nbsp;</span>
-      <span>🚔 Politie-inval op Wallen – 3 spelers opgepakt &nbsp;·&nbsp;</span>
-      <span>💀 Zandman_NL heeft Don Peppino geëlimineerd &nbsp;·&nbsp;</span>
-      <span>💰 Familie "De Mokum Wolves" veroverde Rotterdam &nbsp;·&nbsp;</span>
-      <span>🔫 Grootse heist: €4.800.000 buitgemaakt op Schiphol &nbsp;·&nbsp;</span>
-      <span>👑 ShadowKing bereikt rang "Don" &nbsp;·&nbsp;</span>
-      <span>🚔 Politie-inval op Wallen – 3 spelers opgepakt &nbsp;·&nbsp;</span>
+    <div class="ticker__label">LIVE</div>
+    <div class="ticker__wrap">
+      <div class="ticker__track">
+        <span>💀 Ewa_Boef heeft Viper030 koud gemaakt &nbsp;·&nbsp;</span>
+        <span>💰 Crew "De Mokum Boys" pakte Rotterdam &nbsp;·&nbsp;</span>
+        <span>🔫 Grootste overval ooit: €6.200.000 op Schiphol &nbsp;·&nbsp;</span>
+        <span>👑 ShadowKid bereikt rang "Kingpin" &nbsp;·&nbsp;</span>
+        <span>🚔 Politie-inval in Den Haag – 4 spelers in de bak &nbsp;·&nbsp;</span>
+        <span>💊 MoroccanDon opent nieuw drugsnetwerk in Utrecht &nbsp;·&nbsp;</span>
+        <span>🏆 Weekly toplijst: Ghost_030 staat op #1 &nbsp;·&nbsp;</span>
+        <span>💀 Ewa_Boef heeft Viper030 koud gemaakt &nbsp;·&nbsp;</span>
+        <span>💰 Crew "De Mokum Boys" pakte Rotterdam &nbsp;·&nbsp;</span>
+        <span>🔫 Grootste overval ooit: €6.200.000 op Schiphol &nbsp;·&nbsp;</span>
+        <span>👑 ShadowKid bereikt rang "Kingpin" &nbsp;·&nbsp;</span>
+        <span>🚔 Politie-inval in Den Haag – 4 spelers in de bak &nbsp;·&nbsp;</span>
+        <span>💊 MoroccanDon opent nieuw drugsnetwerk in Utrecht &nbsp;·&nbsp;</span>
+        <span>🏆 Weekly toplijst: Ghost_030 staat op #1 &nbsp;·&nbsp;</span>
+      </div>
     </div>
   </div>
 
   <!-- FEATURES -->
   <section class="features section" id="features">
     <div class="container">
-      <h2 class="section__title">Alles wat een echte crimineel nodig heeft</h2>
-      <p class="section__sub">Een browser-based MMORPG zonder downloads. Speel overal, altijd.</p>
+      <div class="section__head">
+        <span class="section__tag">WAT KAN JE DOEN</span>
+        <h2 class="section__title">Alles wat een<br /><em class="gold">echte boef</em> nodig heeft</h2>
+        <p class="section__sub">Gratis in je browser. Geen download. Start in 60 seconden.</p>
+      </div>
       <div class="features__grid">
         <div class="feature-card">
           <div class="feature-card__icon">🏙️</div>
-          <h3>Levende Onderwereld</h3>
-          <p>Van de Amsterdamse grachten tot de Rotterdamse havens – elk district heeft zijn eigen macht­hebbers, economie en gevaren.</p>
+          <h3>Levende straat</h3>
+          <p>Van de Amsterdamse jordaan tot de Rotterdamse haven. Elk wijkje heeft z'n eigen boss, z'n eigen regels.</p>
+        </div>
+        <div class="feature-card feature-card--gold">
+          <div class="feature-card__icon">💰</div>
+          <h3>Geld verdienen</h3>
+          <p>Drugslab, wapenhandel, oplichtingen. Jij bepaalt hoe je je cash binnenhaalt – en hoe je 't beschermt.</p>
         </div>
         <div class="feature-card">
           <div class="feature-card__icon">🤝</div>
-          <h3>Families & Allianties</h3>
-          <p>Richt je eigen familie op of sluit je aan bij een gevestigde organisatie. Loyaliteit betaalt – maar verraad loont soms meer.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">💼</div>
-          <h3>Criminele Businesses</h3>
-          <p>Drugs­labs, wapenhandel, stromannen en casino's. Bouw een imperium dat geld genereert terwijl jij slaapt.</p>
+          <h3>Crew bouwen</h3>
+          <p>Richt je eigen crew op. Zet de juiste mannen op de juiste plek. Maar hou ze ook in de gaten – niemand is te vertrouwen.</p>
         </div>
         <div class="feature-card">
           <div class="feature-card__icon">🔫</div>
-          <h3>Strategische Gevechten</h3>
-          <p>Plan overvallen, liquideer rivalen en organiseer drive-bys. Elke beslissing heeft consequenties.</p>
+          <h3>Rivalen uitschakelen</h3>
+          <p>Hits plaatsen, liquidaties plannen, drive-bys uitvoeren. Elke zet heeft z'n prijs. En elke vijand z'n zwakke plek.</p>
         </div>
-        <div class="feature-card">
+        <div class="feature-card feature-card--gold">
           <div class="feature-card__icon">🗺️</div>
-          <h3>Territoriumbeheer</h3>
-          <p>Vecht om districten, hef belasting op andere spelers en bescherm je eigen grond met geweld of diplomatie.</p>
+          <h3>Territorium veroveren</h3>
+          <p>Bezet wijken, hef belasting op andere spelers. Hoe meer grond, hoe meer macht. Bescherm 't of verlies alles.</p>
         </div>
         <div class="feature-card">
           <div class="feature-card__icon">📈</div>
-          <h3>Rangsysteem</h3>
-          <p>Van Straatjongen tot Parrain – 12 rangen, elk met unieke privileges, wapens en respect op de straat.</p>
+          <h3>12 rangen</h3>
+          <p>Van straatjong tot Kingpin. Elke rang brengt nieuwe moves, betere wapens en meer respect in de straat.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- GOLD BANNER -->
+  <div class="gold-banner">
+    <div class="gold-banner__track">
+      <span>GRATIS SPELEN</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>GEEN DOWNLOAD</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>PURE STRAAT</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>150.000+ SPELERS</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>GRATIS SPELEN</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>GEEN DOWNLOAD</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>PURE STRAAT</span>
+      <span class="gold-banner__sep">◆</span>
+      <span>150.000+ SPELERS</span>
+      <span class="gold-banner__sep">◆</span>
+    </div>
+  </div>
 
   <!-- HOE HET WERKT -->
   <section class="how section" id="hoe-het-werkt">
     <div class="container">
-      <h2 class="section__title">Van nobody naar <span class="accent">Don</span></h2>
-      <p class="section__sub">Vier stappen naar de top van de criminele ladder.</p>
+      <div class="section__head">
+        <span class="section__tag">STAP VOOR STAP</span>
+        <h2 class="section__title">Van nobody<br />naar <em class="gold">Kingpin</em></h2>
+      </div>
       <div class="how__steps">
         <div class="step">
           <div class="step__num">01</div>
-          <h3>Registreer</h3>
-          <p>Maak een gratis account aan in minder dan 60 seconden. Geen download, geen creditcard.</p>
+          <div class="step__content">
+            <h3>Account aanmaken</h3>
+            <p>Gratis. Geen creditcard, geen bullshit. Alleen een gebruikersnaam en je bent erin.</p>
+          </div>
         </div>
-        <div class="step__arrow">→</div>
+        <div class="step__connector">
+          <div class="step__line"></div>
+          <div class="step__arrow-down">↓</div>
+        </div>
         <div class="step">
           <div class="step__num">02</div>
-          <h3>Kies je pad</h3>
-          <p>Bepaal je startstad en specialisatie: hitman, smokkelaar, hacker of zakenman.</p>
+          <div class="step__content">
+            <h3>Kies je stad</h3>
+            <p>Amsterdam, Rotterdam, Den Haag of Eindhoven. Elke stad heeft z'n eigen scene, z'n eigen gevaren.</p>
+          </div>
         </div>
-        <div class="step__arrow">→</div>
+        <div class="step__connector">
+          <div class="step__line"></div>
+          <div class="step__arrow-down">↓</div>
+        </div>
         <div class="step">
           <div class="step__num">03</div>
-          <h3>Bouw je netwerk</h3>
-          <p>Sluit je aan bij een familie, verdien respect en breid je invloed uit over de steden.</p>
+          <div class="step__content">
+            <h3>Bouw je netwerk</h3>
+            <p>Joins een crew of begin solo. Verdien respect, leg connecties en zet je eerste stappen in de onderwereld.</p>
+          </div>
         </div>
-        <div class="step__arrow">→</div>
-        <div class="step">
+        <div class="step__connector">
+          <div class="step__line"></div>
+          <div class="step__arrow-down">↓</div>
+        </div>
+        <div class="step step--gold">
           <div class="step__num">04</div>
-          <h3>Heers</h3>
-          <p>Elimineer concurrenten, beheers de economie en schrijf jouw naam in de geschiedenis van Bulletstar.</p>
+          <div class="step__content">
+            <h3>Heers over de straat</h3>
+            <p>Jouw naam. Jouw regels. Jouw stad. Niemand vertelt jou wat je moet doen.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SCREENSHOTS / GAMEPLAY PREVIEW -->
-  <section class="screenshots section" id="screenshots">
+  <!-- GAME PREVIEW / SCREENSHOTS -->
+  <section class="preview section" id="preview">
     <div class="container">
-      <h2 class="section__title">Een blik in de onderwereld</h2>
-      <p class="section__sub">Browser-based gameplay, volledig in het Nederlands.</p>
-      <div class="screenshots__grid">
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
-            <div class="mock__header">
-              <span class="mock__dot red"></span>
-              <span class="mock__dot yellow"></span>
-              <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Dashboard</span>
+      <div class="section__head">
+        <span class="section__tag">GAMEPLAYBLIK</span>
+        <h2 class="section__title">Zo ziet de<br /><em class="gold">straat</em> eruit</h2>
+        <p class="section__sub">Browser-based. Volledig in het Nederlands. Speel overal.</p>
+      </div>
+      <div class="preview__grid">
+        <!-- Mock 1: Dashboard -->
+        <div class="preview-card" data-reveal>
+          <div class="preview-card__mock">
+            <div class="mock__topbar">
+              <div class="mock__logo-sm">N</div>
+              <span class="mock__name">Ewa_Boef</span>
+              <span class="mock__rank-badge">KINGPIN</span>
+              <span class="mock__cash">€ 4.820.000</span>
             </div>
             <div class="mock__body">
               <div class="mock__sidebar">
-                <div class="mock__nav-item active">🏠 Dashboard</div>
-                <div class="mock__nav-item">🔫 Acties</div>
-                <div class="mock__nav-item">💰 Crimineel</div>
-                <div class="mock__nav-item">👥 Familie</div>
+                <div class="mock__nav-item mock__nav-item--active">🏠 Dashboard</div>
+                <div class="mock__nav-item">🔫 Straat</div>
+                <div class="mock__nav-item">💰 Business</div>
+                <div class="mock__nav-item">👥 Crew</div>
                 <div class="mock__nav-item">🗺️ Kaart</div>
                 <div class="mock__nav-item">📬 Berichten</div>
               </div>
               <div class="mock__main">
-                <div class="mock__profile-row">
-                  <div class="mock__avatar">BS</div>
-                  <div>
-                    <div class="mock__username">BlackSerpent</div>
-                    <div class="mock__rank">⭐ Onderboss &nbsp;·&nbsp; Amsterdam</div>
-                  </div>
-                  <div class="mock__cash">€ 2.847.500</div>
-                </div>
                 <div class="mock__bars">
-                  <div class="mock__bar-label">Respect <span>7.840 / 10.000</span></div>
-                  <div class="mock__bar"><div class="mock__bar-fill" style="width:78%"></div></div>
-                  <div class="mock__bar-label">Energie <span>72 / 100</span></div>
-                  <div class="mock__bar"><div class="mock__bar-fill energy" style="width:72%"></div></div>
+                  <div class="mock__bar-row">
+                    <span>Respect</span><span>8.240 / 10.000</span>
+                  </div>
+                  <div class="mock__bar"><div class="mock__bar-fill" style="width:82%"></div></div>
+                  <div class="mock__bar-row">
+                    <span>Energie</span><span>68 / 100</span>
+                  </div>
+                  <div class="mock__bar"><div class="mock__bar-fill mock__bar-fill--gold" style="width:68%"></div></div>
                 </div>
-                <div class="mock__events">
-                  <div class="mock__event">💀 Jij hebt Viper_030 geëlimineerd – +320 respect</div>
-                  <div class="mock__event">💰 Drugslab opbrengst: €180.000</div>
-                  <div class="mock__event">📬 Bericht van Don Corleone_NL</div>
+                <div class="mock__feed">
+                  <div class="mock__feed-item">💀 Jij hebt Viper030 uitgeschakeld +450 respect</div>
+                  <div class="mock__feed-item">💰 Drugslab opbrengst: €240.000</div>
+                  <div class="mock__feed-item">📬 Bericht van MoroccanDon</div>
+                  <div class="mock__feed-item">🔫 Hit-opdracht beschikbaar: €80.000</div>
                 </div>
               </div>
             </div>
           </div>
-          <p class="screenshot-card__caption">Persoonlijk dashboard</p>
+          <p class="preview-card__label">Persoonlijk dashboard</p>
         </div>
 
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
-            <div class="mock__header">
-              <span class="mock__dot red"></span>
-              <span class="mock__dot yellow"></span>
-              <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Familieoverzicht</span>
+        <!-- Mock 2: Crew -->
+        <div class="preview-card" data-reveal>
+          <div class="preview-card__mock">
+            <div class="mock__topbar">
+              <div class="mock__logo-sm">N</div>
+              <span class="mock__name">Ewa_Boef</span>
+              <span class="mock__rank-badge">KINGPIN</span>
+              <span class="mock__cash">€ 4.820.000</span>
             </div>
             <div class="mock__body">
               <div class="mock__sidebar">
                 <div class="mock__nav-item">🏠 Dashboard</div>
-                <div class="mock__nav-item">🔫 Acties</div>
-                <div class="mock__nav-item">💰 Crimineel</div>
-                <div class="mock__nav-item active">👥 Familie</div>
+                <div class="mock__nav-item">🔫 Straat</div>
+                <div class="mock__nav-item">💰 Business</div>
+                <div class="mock__nav-item mock__nav-item--active">👥 Crew</div>
                 <div class="mock__nav-item">🗺️ Kaart</div>
                 <div class="mock__nav-item">📬 Berichten</div>
               </div>
               <div class="mock__main">
-                <div class="mock__family-title">De Mokum Wolves 🐺</div>
-                <div class="mock__family-sub">Rang #1 &nbsp;·&nbsp; 48 leden &nbsp;·&nbsp; Amsterdam & Rotterdam</div>
-                <div class="mock__family-stats">
-                  <div class="mock__fstat"><span>💰</span> €18.4M familievermogen</div>
-                  <div class="mock__fstat"><span>🗺️</span> 6 districten in bezit</div>
-                  <div class="mock__fstat"><span>💀</span> 1.204 eliminaties</div>
+                <div class="mock__crew-title">De Mokum Boys 🐍</div>
+                <div class="mock__crew-sub">Rang #1 · 54 leden · Amsterdam & Rotterdam</div>
+                <div class="mock__crew-stats">
+                  <div class="mock__cstat">💰 €24.6M crewvermogen</div>
+                  <div class="mock__cstat">🗺️ 8 wijken in bezit</div>
+                  <div class="mock__cstat">💀 2.104 eliminaties</div>
                 </div>
                 <div class="mock__members">
-                  <div class="mock__member"><span class="mock__member-rank">Don</span> Corleone_NL</div>
-                  <div class="mock__member"><span class="mock__member-rank">Underboss</span> BlackSerpent</div>
-                  <div class="mock__member"><span class="mock__member-rank">Capo</span> Wolfpack_020</div>
-                  <div class="mock__member"><span class="mock__member-rank">Soldaat</span> GhostRide_R</div>
+                  <div class="mock__member"><span class="mock__mbadge mock__mbadge--king">Kingpin</span>Ewa_Boef</div>
+                  <div class="mock__member"><span class="mock__mbadge">Underboss</span>Ghost_030</div>
+                  <div class="mock__member"><span class="mock__mbadge">Capo</span>MoroccanDon</div>
+                  <div class="mock__member"><span class="mock__mbadge">Soldaat</span>Vince_RTM</div>
                 </div>
               </div>
             </div>
           </div>
-          <p class="screenshot-card__caption">Familiebeheer</p>
+          <p class="preview-card__label">Crew beheer</p>
         </div>
 
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
-            <div class="mock__header">
-              <span class="mock__dot red"></span>
-              <span class="mock__dot yellow"></span>
-              <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Kaart van Nederland</span>
+        <!-- Mock 3: Map -->
+        <div class="preview-card" data-reveal>
+          <div class="preview-card__mock">
+            <div class="mock__topbar">
+              <div class="mock__logo-sm">N</div>
+              <span class="mock__name">Ewa_Boef</span>
+              <span class="mock__rank-badge">KINGPIN</span>
+              <span class="mock__cash">€ 4.820.000</span>
             </div>
             <div class="mock__body mock__body--map">
               <div class="mock__map">
-                <div class="mock__city city--ams">🏙️<span>Amsterdam</span><small>De Mokum Wolves</small></div>
-                <div class="mock__city city--rot">🏭<span>Rotterdam</span><small>Harbor Syndicate</small></div>
-                <div class="mock__city city--utr">🌿<span>Utrecht</span><small>Vrij district</small></div>
-                <div class="mock__city city--hag">⚖️<span>Den Haag</span><small>Gevecht gaande</small></div>
-                <div class="mock__city city--ein">🔧<span>Eindhoven</span><small>Steel Brotherhood</small></div>
-                <div class="mock__city city--gro">❄️<span>Groningen</span><small>Vrij district</small></div>
-                <div class="mock__map-legend">
-                  <span class="legend-item"><span class="dot dot--owned"></span>Jouw familie</span>
-                  <span class="legend-item"><span class="dot dot--enemy"></span>Vijand</span>
-                  <span class="legend-item"><span class="dot dot--war"></span>Oorlog</span>
-                  <span class="legend-item"><span class="dot dot--free"></span>Vrij</span>
+                <div class="mock__map-title">🗺️ Kaart van Nederland</div>
+                <div class="mock__cities">
+                  <div class="mock__city mock__city--owned">
+                    <span class="mock__city-icon">🏙️</span>
+                    <span class="mock__city-name">Amsterdam</span>
+                    <span class="mock__city-crew">De Mokum Boys</span>
+                  </div>
+                  <div class="mock__city mock__city--enemy">
+                    <span class="mock__city-icon">🏭</span>
+                    <span class="mock__city-name">Rotterdam</span>
+                    <span class="mock__city-crew">Harbor Kings</span>
+                  </div>
+                  <div class="mock__city mock__city--war">
+                    <span class="mock__city-icon">⚔️</span>
+                    <span class="mock__city-name">Den Haag</span>
+                    <span class="mock__city-crew">Oorlog gaande</span>
+                  </div>
+                  <div class="mock__city mock__city--free">
+                    <span class="mock__city-icon">🌿</span>
+                    <span class="mock__city-name">Utrecht</span>
+                    <span class="mock__city-crew">Vrij district</span>
+                  </div>
+                  <div class="mock__city mock__city--free">
+                    <span class="mock__city-icon">🔧</span>
+                    <span class="mock__city-name">Eindhoven</span>
+                    <span class="mock__city-crew">Vrij district</span>
+                  </div>
+                </div>
+                <div class="mock__legend">
+                  <span><span class="dot dot--owned"></span>Jouw crew</span>
+                  <span><span class="dot dot--enemy"></span>Vijand</span>
+                  <span><span class="dot dot--war"></span>Oorlog</span>
+                  <span><span class="dot dot--free"></span>Vrij</span>
                 </div>
               </div>
             </div>
           </div>
-          <p class="screenshot-card__caption">Territoriumkaart</p>
+          <p class="preview-card__label">Territoriumkaart</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FACTIONS -->
-  <section class="factions section" id="factions">
+  <!-- CREWS -->
+  <section class="crews section" id="crews">
     <div class="container">
-      <h2 class="section__title">Kies je factie</h2>
-      <p class="section__sub">Elke speelstijl heeft zijn eigen organisatie. Waar hoor jij thuis?</p>
-      <div class="factions__grid">
-        <div class="faction-card faction--wolves">
-          <div class="faction-card__emblem">🐺</div>
-          <h3>De Mokum Wolves</h3>
-          <p class="faction-card__city">Amsterdam</p>
-          <p>De oudste en machtigste familie van Bulletstar. Strak georganiseerd, genadeloos efficiënt. Voor spelers die loyaliteit boven alles stellen.</p>
-          <div class="faction-card__tags">
-            <span>Territorium</span><span>Politiek</span><span>Handel</span>
+      <div class="section__head">
+        <span class="section__tag">KIES JE SIDE</span>
+        <h2 class="section__title">Bij welke<br /><em class="gold">crew</em> hoor jij?</h2>
+        <p class="section__sub">Elke crew heeft z'n eigen stijl. Welke past bij jou?</p>
+      </div>
+      <div class="crews__grid">
+        <div class="crew-card crew-card--snake">
+          <div class="crew-card__glow"></div>
+          <div class="crew-card__emblem">🐍</div>
+          <h3>De Mokum Boys</h3>
+          <p class="crew-card__city">📍 Amsterdam</p>
+          <p>De oudste en gevaarlijkste crew van Nancy. Strak georganiseerd. Genadeloos. Voor spelers die loyaliteit boven alles zetten.</p>
+          <div class="crew-card__tags">
+            <span>Territorium</span>
+            <span>Politiek</span>
+            <span>Handel</span>
           </div>
+          <div class="crew-card__stat">Rang #1 · 54 leden</div>
         </div>
-        <div class="faction-card faction--harbor">
-          <div class="faction-card__emblem">⚓</div>
-          <h3>Harbor Syndicate</h3>
-          <p class="faction-card__city">Rotterdam</p>
-          <p>Smokkelaars en haven­criminelen die de import en export van alles wat verboden is controleren. Rijkste factie qua cashflow.</p>
-          <div class="faction-card__tags">
-            <span>Smokkel</span><span>Handel</span><span>Export</span>
+        <div class="crew-card crew-card--harbor">
+          <div class="crew-card__glow"></div>
+          <div class="crew-card__emblem">⚓</div>
+          <h3>Harbor Kings</h3>
+          <p class="crew-card__city">📍 Rotterdam</p>
+          <p>De haven is hun koninkrijk. Alles wat illegaal de grens over gaat, passeert langs hun handen. Rijkste crew in het spel.</p>
+          <div class="crew-card__tags">
+            <span>Smokkel</span>
+            <span>Handel</span>
+            <span>Cash</span>
           </div>
+          <div class="crew-card__stat">Rang #2 · 41 leden</div>
         </div>
-        <div class="faction-card faction--steel">
-          <div class="faction-card__emblem">⚙️</div>
-          <h3>Steel Brotherhood</h3>
-          <p class="faction-card__city">Eindhoven</p>
-          <p>Voormalige motorclub die uitgroeide tot een crimineel machtsblok. Gespecialiseerd in wapenhandel en gewapende conflicten.</p>
-          <div class="faction-card__tags">
-            <span>Wapens</span><span>Geweld</span><span>Oorlog</span>
-          </div>
-        </div>
-        <div class="faction-card faction--ghost">
-          <div class="faction-card__emblem">👻</div>
+        <div class="crew-card crew-card--ghost">
+          <div class="crew-card__glow"></div>
+          <div class="crew-card__emblem">👻</div>
           <h3>Ghost Network</h3>
-          <p class="faction-card__city">Den Haag</p>
-          <p>Hackers, fraudeurs en informanten. Opereren vanuit de schaduw. Weinig leden, enorme invloed. Voor de sluwe strategen.</p>
-          <div class="faction-card__tags">
-            <span>Hacking</span><span>Fraude</span><span>Spionage</span>
+          <p class="crew-card__city">📍 Den Haag</p>
+          <p>Niemand weet wie ze zijn. Hackers, spionnen en informanten. Klein maar dodelijk. Voor de stille strategen.</p>
+          <div class="crew-card__tags">
+            <span>Hacking</span>
+            <span>Fraude</span>
+            <span>Intel</span>
           </div>
+          <div class="crew-card__stat">Rang #3 · 28 leden</div>
+        </div>
+        <div class="crew-card crew-card--steel">
+          <div class="crew-card__glow"></div>
+          <div class="crew-card__emblem">⚙️</div>
+          <h3>Steel Brotherhood</h3>
+          <p class="crew-card__city">📍 Eindhoven</p>
+          <p>Voormalige MC, nu een crimineel machtsblok. Ze leveren wapens aan iedereen – voor de juiste prijs.</p>
+          <div class="crew-card__tags">
+            <span>Wapens</span>
+            <span>Geweld</span>
+            <span>Macht</span>
+          </div>
+          <div class="crew-card__stat">Rang #4 · 35 leden</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SOCIAL PROOF -->
+  <!-- TESTIMONIALS -->
   <section class="testimonials section">
     <div class="container">
-      <h2 class="section__title">Wat zeggen de spelers?</h2>
+      <div class="section__head">
+        <span class="section__tag">WAT ZE ZEGGEN</span>
+        <h2 class="section__title">De straat<br /><em class="gold">praat</em></h2>
+      </div>
       <div class="testimonials__grid">
         <div class="testimonial">
-          <p>"Bulletstar is het enige spel waar ik echt niet meer mee kan stoppen. De familieoorlog van vorig weekend was episch – 6 uur lang."</p>
-          <div class="testimonial__author">— Zandman_NL, Don &nbsp;·&nbsp; Amsterdam</div>
+          <div class="testimonial__quote">"</div>
+          <p>Nancy is het enige spel waar ik echt niet mee kan stoppen. De crewoorlog vorige week was waanzinnig – 8 uur lang non-stop.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">EW</div>
+            <div>
+              <strong>Ewa_Boef</strong>
+              <span>Kingpin · Amsterdam</span>
+            </div>
+          </div>
         </div>
         <div class="testimonial">
-          <p>"Begon als niemand, nu leid ik een familie van 40 man. Nergens anders zo'n goede community als hier."</p>
-          <div class="testimonial__author">— Viper_030, Capo &nbsp;·&nbsp; Rotterdam</div>
+          <div class="testimonial__quote">"</div>
+          <p>Begon als een nobody, nu leid ik de grootste crew van Rotterdam. Nergens anders zo'n goede community.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">VR</div>
+            <div>
+              <strong>Vince_RTM</strong>
+              <span>Underboss · Rotterdam</span>
+            </div>
+          </div>
         </div>
         <div class="testimonial">
-          <p>"Het territoriumsysteem is geniaal. Elk district voelt echt aan als waardevol bezit. Elke aanval is een politieke beslissing."</p>
-          <div class="testimonial__author">— ShadowKing, Underboss &nbsp;·&nbsp; Den Haag</div>
+          <div class="testimonial__quote">"</div>
+          <p>Het territoriumsysteem is iets anders. Elke wijk voelt echt aan. Elke aanval is een politieke beslissing. Top game.</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">GH</div>
+            <div>
+              <strong>Ghost_030</strong>
+              <span>Capo · Den Haag</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -338,13 +483,17 @@
   <section class="register section" id="register">
     <div class="container">
       <div class="register__box">
-        <h2>Klaar om je verhaal te schrijven?</h2>
-        <p>Gratis registratie. Geen download vereist. Begin in 60 seconden.</p>
+        <div class="register__glow"></div>
+        <span class="section__tag">STAP IN DE STRAAT</span>
+        <h2 class="register__title">Klaar om te beginnen?</h2>
+        <p class="register__sub">Gratis account. Geen download. Begin in 60 seconden.<br />150.000+ gingen je voor.</p>
         <form class="register__form" onsubmit="handleRegister(event)">
-          <input type="text" placeholder="Gebruikersnaam" required autocomplete="off" />
-          <input type="email" placeholder="E-mailadres" required autocomplete="off" />
+          <div class="form__row">
+            <input type="text" placeholder="Jouw gebruikersnaam" required autocomplete="off" />
+            <input type="email" placeholder="E-mailadres" required autocomplete="off" />
+          </div>
           <input type="password" placeholder="Wachtwoord" required />
-          <button type="submit" class="btn btn--primary">Account aanmaken →</button>
+          <button type="submit" class="btn btn--primary btn--xl">Account aanmaken – het is gratis →</button>
         </form>
         <p class="register__terms">Door je te registreren ga je akkoord met de <a href="#">Algemene Voorwaarden</a> en het <a href="#">Privacybeleid</a>.</p>
       </div>
@@ -356,36 +505,45 @@
     <div class="container">
       <div class="footer__top">
         <div class="footer__brand">
-          <span class="logo-star">★</span> Bulletstar.nl
-          <p>Het originele Nederlandse maffia MMORPG. Speel gratis, heers voor eeuwig.</p>
+          <div class="footer__logo">
+            <span class="logo-icon">N</span>
+            <span class="logo-text">NANCY</span>
+          </div>
+          <p>Het originele Nederlandse straatspel.<br />Speel gratis, heers voor eeuwig.</p>
+          <div class="footer__social">
+            <a href="#" class="social-btn">Discord</a>
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">TikTok</a>
+          </div>
         </div>
         <div class="footer__links">
-          <div>
+          <div class="footer__col">
             <strong>Spel</strong>
             <a href="#">Features</a>
-            <a href="#">Families</a>
+            <a href="#">Crews</a>
             <a href="#">Ranglijst</a>
             <a href="#">Nieuws</a>
           </div>
-          <div>
+          <div class="footer__col">
             <strong>Community</strong>
             <a href="#">Forum</a>
             <a href="#">Discord</a>
-            <a href="#">Twitter / X</a>
+            <a href="#">Instagram</a>
             <a href="#">Handleiding</a>
           </div>
-          <div>
+          <div class="footer__col">
             <strong>Support</strong>
-            <a href="#">Veelgestelde vragen</a>
+            <a href="#">FAQ</a>
             <a href="#">Contact</a>
             <a href="#">Bugreport</a>
             <a href="#">Premium</a>
           </div>
         </div>
       </div>
+      <div class="footer__divider"></div>
       <div class="footer__bottom">
-        <p>&copy; 2026 Bulletstar.nl – Alle rechten voorbehouden.</p>
-        <p>Bulletstar.nl is fictie. Alle namen, steden en gebeurtenissen zijn verzonnen voor entertainment.</p>
+        <p>© 2026 Nancy.nl – Alle rechten voorbehouden.</p>
+        <p class="footer__disclaimer">Nancy is fictie. Alle namen, steden en acties zijn verzonnen voor entertainment.</p>
       </div>
     </div>
   </footer>
