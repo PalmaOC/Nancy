@@ -5,13 +5,13 @@ const nav = document.querySelector('.nav');
 
 window.addEventListener('scroll', () => {
   nav.style.borderBottomColor = window.scrollY > 10
-    ? 'rgba(255, 45, 138, 0.25)'
+    ? 'rgba(255, 45, 138, 0.3)'
     : 'rgba(180, 92, 255, 0.2)';
 }, { passive: true });
 
 // ── Smooth reveal on scroll ────────────────────────────────
 const revealEls = document.querySelectorAll(
-  '.feature-card, .step, .slot-card, .vip-card, .review-card'
+  '.feature-card, .step, .baddie-card, .review-card, .mock-card'
 );
 
 const observer = new IntersectionObserver((entries) => {
@@ -35,20 +35,18 @@ function handleRegister(e) {
   const btn = e.target.querySelector('button[type="submit"]');
 
   btn.disabled = true;
-  btn.textContent = 'Account aanmaken...';
-  btn.style.opacity = '.7';
+  btn.textContent = 'Jouw Baddie wordt aangemaakt... 💅';
+  btn.style.opacity = '.75';
 
-  // Simulate async – replace with real API call
   setTimeout(() => {
-    btn.textContent = '✓ Welkom bij Baddie.nl! 💅';
+    btn.textContent = '✨ Welkom bij Baddie.nl! Je glow-up begint nu!';
     btn.style.background = 'linear-gradient(135deg, #27ae60, #1e8449)';
-    btn.style.borderColor = '#27ae60';
     btn.style.opacity = '1';
 
     e.target.querySelectorAll('input').forEach(input => {
       input.disabled = true;
     });
-  }, 1200);
+  }, 1400);
 }
 
 // ── Stat counter animation ─────────────────────────────────
@@ -60,32 +58,26 @@ const countObserver = new IntersectionObserver((entries) => {
 
     const el = entry.target;
     const raw = el.textContent;
-    // Match digits and optional dot (e.g. "94.800" or "2.4")
-    const match = raw.match(/[\d,.]+/);
+    const match = raw.match(/[\d.]+/);
     if (!match) return;
 
-    const numStr = match[0].replace(',', '.');
-    const target = parseFloat(numStr.replace(/\./g, numStr.split('.').length > 2 ? '' : '.'));
-    const suffix = raw.replace(/[\d,.]+/, '');
-    const hasDecimal = numStr.split('.').length === 2 && numStr.split('.')[1].length <= 1;
+    const numStr = match[0];
     const hasDotThousands = numStr.includes('.') && numStr.split('.')[1].length === 3;
+    const target = hasDotThousands
+      ? parseInt(numStr.replace('.', ''), 10)
+      : parseFloat(numStr);
+    const suffix = raw.replace(/[\d.]+/, '');
     const duration = 1800;
     const start = performance.now();
 
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
+      const value = Math.floor(eased * target);
 
-      let value;
-      if (hasDecimal && !hasDotThousands) {
-        value = (eased * target).toFixed(1);
-      } else if (hasDotThousands) {
-        value = Math.floor(eased * parseFloat(numStr.replace('.', ''))).toLocaleString('nl-NL');
-      } else {
-        value = Math.floor(eased * target).toLocaleString('nl-NL');
-      }
-
-      el.textContent = value + suffix;
+      el.textContent = hasDotThousands
+        ? value.toLocaleString('nl-NL') + suffix
+        : value + suffix;
 
       if (progress < 1) requestAnimationFrame(tick);
     };
@@ -95,20 +87,9 @@ const countObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.5 });
 
-statNums.forEach(el => countObserver.observe(el));
-
-// ── Slot reel shimmer on hover ─────────────────────────────
-document.querySelectorAll('.slot-card').forEach(card => {
-  card.addEventListener('mouseenter', () => {
-    const reels = card.querySelectorAll('.reel');
-    reels.forEach((reel, i) => {
-      setTimeout(() => {
-        reel.style.transition = 'background .2s';
-        reel.style.background = 'rgba(255, 45, 138, 0.12)';
-        setTimeout(() => {
-          reel.style.background = '';
-        }, 300);
-      }, i * 80);
-    });
-  });
+statNums.forEach(el => {
+  // Skip non-numeric stats (like ∞)
+  if (/\d/.test(el.textContent)) {
+    countObserver.observe(el);
+  }
 });
