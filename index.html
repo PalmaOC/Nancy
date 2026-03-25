@@ -7,7 +7,7 @@
   <meta name="description" content="Baddie.nl – Het hilarische social game voor girls &amp; gays. Bomvol glucosevaders, glow-ups, humor en strategie. Bouw je imperium en word de ultieme Baddie." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600;700;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Fredoka+One&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -27,54 +27,67 @@
   <!-- NAV -->
   <nav class="nav">
     <div class="nav__inner">
-      <a href="#" class="nav__logo">
-        😈 Baddie
-      </a>
-      <ul class="nav__links">
+      <ul class="nav__links nav__links--left">
         <li><a href="#features">Het Spel</a></li>
         <li><a href="#hoe-het-werkt">Hoe het werkt</a></li>
-        <li><a href="#baddies">De Baddies</a></li>
-        <li><a href="#community">Community</a></li>
       </ul>
-      <a href="#register" class="btn btn--nav">Speel Gratis 💅</a>
+      <a href="#" class="nav__logo" aria-label="Baddie">
+        <span class="logo-text">Baddie</span>
+        <span class="logo-horns" aria-hidden="true"></span>
+      </a>
+      <ul class="nav__links nav__links--right">
+        <li><a href="#baddies">De Baddies</a></li>
+        <li><a href="#register" class="nav__cta">Speel Gratis</a></li>
+      </ul>
     </div>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
-    <div class="hero__bg-glow"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <div class="hero__badge">✨ 100% DELULU · VOOR GIRLS &amp; GAYS ✨</div>
-      <h1 class="hero__title">
-        Verover de Wereld<br />
-        van de <span class="accent-script">Baddies</span>
-      </h1>
-      <p class="hero__sub">
-        Bomvol glucosevaders, humor, actie &amp; strategie.<br />
-        Verbeter je skills, bouw je imperium en beleef<br />
-        jouw ultieme <em>glow-up</em>.
-      </p>
-      <div class="hero__cta">
-        <a href="#register" class="btn btn--primary">Begin Je Glow-Up →</a>
-        <a href="#hoe-het-werkt" class="btn btn--ghost">Hoe werkt het?</a>
-      </div>
-      <div class="hero__stats">
-        <div class="stat">
-          <span class="stat__num" data-target="68400">68.400+</span>
-          <span class="stat__label">Baddies Online</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" data-target="420">420+</span>
-          <span class="stat__label">Glucosevaders Veroverd</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num">∞</span>
-          <span class="stat__label">Delulu Energie</span>
-        </div>
+    <!-- floating bills -->
+    <div class="bills" aria-hidden="true">
+      <span class="bill bill-1">💵</span>
+      <span class="bill bill-2">💵</span>
+      <span class="bill bill-3">💵</span>
+      <span class="bill bill-4">💵</span>
+      <span class="bill bill-5">💵</span>
+      <span class="bill bill-6">💵</span>
+    </div>
+    <!-- left character -->
+    <div class="hero__char hero__char--left" aria-hidden="true">
+      <div class="char-blob char-blob--blonde">
+        <div class="char-face">💁‍♀️</div>
       </div>
     </div>
-    <div class="hero__scroll-hint">↓ Lees verder</div>
+    <!-- center content -->
+    <div class="hero__content">
+      <div class="hero__logo-wrap">
+        <span class="hero__logo-text">Baddie</span>
+      </div>
+      <h1 class="hero__tagline">Het spel voor Baddies</h1>
+      <p class="hero__sub">
+        Bomvol glucosevaders, humor, actie &amp; strategie.<br />
+        100% delulu — speciaal voor girls &amp; gays.
+      </p>
+      <a href="#register" class="btn btn--hero">Meld je gratis aan</a>
+      <p class="hero__login">Ben je al lid? <a href="#register">Login</a></p>
+      <div class="hero__app-badges">
+        <a href="#" class="app-badge app-badge--apple">
+          <span class="app-badge__icon">🍎</span>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a href="#" class="app-badge app-badge--google">
+          <span class="app-badge__icon">▶</span>
+          <span><small>GET IT ON</small>Google Play</span>
+        </a>
+      </div>
+    </div>
+    <!-- right character -->
+    <div class="hero__char hero__char--right" aria-hidden="true">
+      <div class="char-blob char-blob--dark">
+        <div class="char-face">😈</div>
+      </div>
+    </div>
   </header>
 
   <!-- TICKER -->
@@ -413,40 +426,15 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          😈 Baddie.nl
-          <p>Het hilarische social game voor girls &amp; gays. Bouw je imperium, vang je glucosevader en beleef jouw ultieme glow-up.</p>
-        </div>
-        <div class="footer__links">
-          <div>
-            <strong>Het Spel</strong>
-            <a href="#">Features</a>
-            <a href="#">Baddie Types</a>
-            <a href="#">Ranglijst</a>
-            <a href="#">Nieuws</a>
-          </div>
-          <div>
-            <strong>Community</strong>
-            <a href="#">Discord</a>
-            <a href="#">TikTok</a>
-            <a href="#">Instagram</a>
-            <a href="#">Handleiding</a>
-          </div>
-          <div>
-            <strong>Support</strong>
-            <a href="#">Veelgestelde vragen</a>
-            <a href="#">Contact</a>
-            <a href="#">Bugreport</a>
-            <a href="#">Premium</a>
-          </div>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>&copy; 2026 Baddie.nl – Alle rechten voorbehouden.</p>
-        <p>Baddie.nl is een fictief social game. Alle namen, districten en glucosevaders zijn uitsluitend bedoeld voor entertainment. 😈</p>
-      </div>
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; 2026 Baddie</p>
+      <nav class="footer__nav">
+        <a href="#">🏠 Home</a>
+        <a href="#">💬 Support</a>
+        <a href="#">🤝 Affiliates</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </nav>
     </div>
   </footer>
 
