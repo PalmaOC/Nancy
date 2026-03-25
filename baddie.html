@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baddie – Join the Gang Sis!</title>
+  <meta name="description" content="Baddie – Het ultieme browser-based girl gang spel. Bouw je crew op, heers over de stad en bewijs dat jij de baddeste bent. Gratis spelen!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="baddie.css" />
+</head>
+<body>
+
+  <!-- FLOATING PARTICLES -->
+  <div class="particles" aria-hidden="true">
+    <span class="particle">💸</span>
+    <span class="particle">👑</span>
+    <span class="particle">💋</span>
+    <span class="particle">💸</span>
+    <span class="particle">✨</span>
+    <span class="particle">💸</span>
+    <span class="particle">👑</span>
+    <span class="particle">💋</span>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo-b">𝔅</span>addie
+      </a>
+      <ul class="nav__links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#hoe-het-werkt">How it works</a></li>
+        <li><a href="#gameplay">Gameplay</a></li>
+        <li><a href="#gangs">Gangs</a></li>
+      </ul>
+      <a href="#register" class="btn btn--nav">Join the Gang 😈</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__glow hero__glow--left" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--right" aria-hidden="true"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+
+      <!-- Logo mark -->
+      <div class="hero__logo-mark" aria-hidden="true">
+        <div class="logo-mark__ring"></div>
+        <div class="logo-mark__b">𝔅</div>
+        <div class="logo-mark__horns">
+          <span class="horn horn--left"></span>
+          <span class="horn horn--right"></span>
+        </div>
+        <div class="logo-mark__tail">
+          <svg viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 8 Q50 40 90 8" stroke="#1a0030" stroke-width="3" fill="none"/>
+            <circle cx="90" cy="8" r="5" fill="#e8003d"/>
+          </svg>
+        </div>
+        <div class="logo-mark__bills">
+          <span class="bill bill--1">💵</span>
+          <span class="bill bill--2">💵</span>
+          <span class="bill bill--3">💵</span>
+        </div>
+      </div>
+
+      <div class="hero__badge">😈 Netherlands #1 Girl Gang Browser Game</div>
+
+      <h1 class="hero__title">
+        Be the <span class="accent">Baddest</span><br />Baddie in the Game.
+      </h1>
+
+      <!-- speech bubble pixel style -->
+      <div class="speech-bubble">
+        <span>join the gang sis!</span>
+      </div>
+
+      <p class="hero__sub">
+        Start als een nobody, bouw je crew op en beheers de straten.<br />
+        Drama, geld, macht en fashion – alles op één plek.<br />
+        Geen download. Gratis. Voor altijd.
+      </p>
+      <div class="hero__cta">
+        <a href="#register" class="btn btn--primary">Speel Gratis 😈</a>
+        <a href="#hoe-het-werkt" class="btn btn--ghost">How does it work?</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">9.200+</span>
+          <span class="stat__label">Active Baddies</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">280+</span>
+          <span class="stat__label">Active Gangs</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">24/7</span>
+          <span class="stat__label">Online wereld</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">↓ scroll sis</div>
+  </header>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>👑 QueenB_020 heeft NovaBitch_NL neergelegd &nbsp;·&nbsp;</span>
+      <span>💸 Gang "Velvet Cartel" veroverde Amsterdam-Zuid &nbsp;·&nbsp;</span>
+      <span>💋 Grootste heist: €3.600.000 gestolen op Schiphol &nbsp;·&nbsp;</span>
+      <span>😈 BaddieBoss bereikt rang "Queen" &nbsp;·&nbsp;</span>
+      <span>🔥 Drama-alert: GlossGirl_R verraadt haar eigen gang &nbsp;·&nbsp;</span>
+      <span>👑 QueenB_020 heeft NovaBitch_NL neergelegd &nbsp;·&nbsp;</span>
+      <span>💸 Gang "Velvet Cartel" veroverde Amsterdam-Zuid &nbsp;·&nbsp;</span>
+      <span>💋 Grootste heist: €3.600.000 gestolen op Schiphol &nbsp;·&nbsp;</span>
+      <span>😈 BaddieBoss bereikt rang "Queen" &nbsp;·&nbsp;</span>
+      <span>🔥 Drama-alert: GlossGirl_R verraadt haar eigen gang &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="container">
+      <h2 class="section__title">Alles wat een echte <span class="accent">Baddie</span> nodig heeft</h2>
+      <p class="section__sub">Browser-based. Geen downloads. Speel overal, altijd, op elk apparaat.</p>
+      <div class="features__grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">👥</div>
+          <h3>Gang System</h3>
+          <p>Richt je eigen gang op of sluit je aan bij een bestaande crew. Loyaliteit betaalt – maar verraad loont soms meer, sis.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">💸</div>
+          <h3>Get That Bag</h3>
+          <p>Bouw businesses op, pak heists, wasser geld. Laat je bank account groeien terwijl jij slaapt.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">🗺️</div>
+          <h3>Stad Dominantie</h3>
+          <p>Vecht om wijken, hef belasting op je rivalen en verdedig je territorium met stijl en geweld.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">😈</div>
+          <h3>Drama & Verraad</h3>
+          <p>Zet allianties op, breek ze af. Spioneer, chanteer en manipuleer. Het echte spel speelt zich af in de DM's.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">👑</div>
+          <h3>Rang Systeem</h3>
+          <p>Van New Girl naar Queen – 10 rangen vol privileges, exclusieve outfits en respect op straat.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">✨</div>
+          <h3>Flex &amp; Vibe</h3>
+          <p>Pas je karakter aan, flex je wealth en laat zien wie de baddeste is in de ranglijst.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how section" id="hoe-het-werkt">
+    <div class="container">
+      <h2 class="section__title">Van <span class="accent">New Girl</span> naar Queen</h2>
+      <p class="section__sub">Vier stappen naar de top van de girl gang ladder.</p>
+      <div class="how__steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <h3>Join</h3>
+          <p>Gratis account in 60 seconden. Kies je username en avatar – maak die eerste indruk.</p>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <h3>Kies je vibe</h3>
+          <p>Kies je startstad en specialisatie: money hustler, fixer, social climber of muscle.</p>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <h3>Bouw je gang</h3>
+          <p>Zoek je besties, form een gang en heers samen over wijken en businesses.</p>
+        </div>
+        <div class="step__arrow">→</div>
+        <div class="step">
+          <div class="step__num">04</div>
+          <h3>Queen up</h3>
+          <p>Elimineer concurrenten, controleer de stad en schrijf jouw naam in de halls of fame.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMEPLAY PREVIEW -->
+  <section class="screenshots section" id="gameplay">
+    <div class="container">
+      <h2 class="section__title">A peek inside <span class="accent">Baddie</span></h2>
+      <p class="section__sub">Browser-based gameplay – speel overal, altijd.</p>
+      <div class="screenshots__grid">
+
+        <!-- Dashboard mock -->
+        <div class="screenshot-card">
+          <div class="screenshot-card__mock">
+            <div class="mock__header">
+              <span class="mock__dot red"></span>
+              <span class="mock__dot yellow"></span>
+              <span class="mock__dot green"></span>
+              <span class="mock__title">Baddie – Dashboard</span>
+            </div>
+            <div class="mock__body">
+              <div class="mock__sidebar">
+                <div class="mock__nav-item active">🏠 Dashboard</div>
+                <div class="mock__nav-item">😈 Acties</div>
+                <div class="mock__nav-item">💸 Geld</div>
+                <div class="mock__nav-item">👥 Gang</div>
+                <div class="mock__nav-item">🗺️ Stad</div>
+                <div class="mock__nav-item">💌 DM's</div>
+              </div>
+              <div class="mock__main">
+                <div class="mock__profile-row">
+                  <div class="mock__avatar">QB</div>
+                  <div>
+                    <div class="mock__username">QueenB_020</div>
+                    <div class="mock__rank">👑 Boss Baddie · Amsterdam</div>
+                  </div>
+                  <div class="mock__cash">€ 3.120.000</div>
+                </div>
+                <div class="mock__bars">
+                  <div class="mock__bar-label">Clout <span>8.240 / 10.000</span></div>
+                  <div class="mock__bar"><div class="mock__bar-fill" style="width:82%"></div></div>
+                  <div class="mock__bar-label">Energy <span>68 / 100</span></div>
+                  <div class="mock__bar"><div class="mock__bar-fill energy" style="width:68%"></div></div>
+                </div>
+                <div class="mock__events">
+                  <div class="mock__event">💸 Business opbrengst: €240.000</div>
+                  <div class="mock__event">😈 Jij hebt NovaBitch_NL neergelegd – +410 clout</div>
+                  <div class="mock__event">💌 DM van GlossGirl_R – urgent</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="screenshot-card__caption">Persoonlijk dashboard</p>
+        </div>
+
+        <!-- Gang mock -->
+        <div class="screenshot-card">
+          <div class="screenshot-card__mock">
+            <div class="mock__header">
+              <span class="mock__dot red"></span>
+              <span class="mock__dot yellow"></span>
+              <span class="mock__dot green"></span>
+              <span class="mock__title">Baddie – Gang Overzicht</span>
+            </div>
+            <div class="mock__body">
+              <div class="mock__sidebar">
+                <div class="mock__nav-item">🏠 Dashboard</div>
+                <div class="mock__nav-item">😈 Acties</div>
+                <div class="mock__nav-item">💸 Geld</div>
+                <div class="mock__nav-item active">👥 Gang</div>
+                <div class="mock__nav-item">🗺️ Stad</div>
+                <div class="mock__nav-item">💌 DM's</div>
+              </div>
+              <div class="mock__main">
+                <div class="mock__family-title">Velvet Cartel 💜</div>
+                <div class="mock__family-sub">Rang #1 · 52 leden · Amsterdam & Rotterdam</div>
+                <div class="mock__family-stats">
+                  <div class="mock__fstat"><span>💸</span> €22.8M gang vermogen</div>
+                  <div class="mock__fstat"><span>🗺️</span> 7 wijken in bezit</div>
+                  <div class="mock__fstat"><span>😈</span> 1.480 eliminated</div>
+                </div>
+                <div class="mock__members">
+                  <div class="mock__member"><span class="mock__member-rank">Queen</span> QueenB_020</div>
+                  <div class="mock__member"><span class="mock__member-rank">Boss</span> GlossGirl_R</div>
+                  <div class="mock__member"><span class="mock__member-rank">Capo</span> VelvetVixen_NL</div>
+                  <div class="mock__member"><span class="mock__member-rank">Soldier</span> PinkPistol_070</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="screenshot-card__caption">Gang beheer</p>
+        </div>
+
+        <!-- Map mock -->
+        <div class="screenshot-card">
+          <div class="screenshot-card__mock">
+            <div class="mock__header">
+              <span class="mock__dot red"></span>
+              <span class="mock__dot yellow"></span>
+              <span class="mock__dot green"></span>
+              <span class="mock__title">Baddie – Stad Overzicht</span>
+            </div>
+            <div class="mock__body mock__body--map">
+              <div class="mock__map">
+                <div class="mock__city city--ams">💜<span>Amsterdam</span><small>Velvet Cartel</small></div>
+                <div class="mock__city city--rot">🌹<span>Rotterdam</span><small>Scarlet Queens</small></div>
+                <div class="mock__city city--utr">✨<span>Utrecht</span><small>Vrij district</small></div>
+                <div class="mock__city city--hag">💥<span>Den Haag</span><small>Gevecht gaande</small></div>
+                <div class="mock__city city--ein">🖤<span>Eindhoven</span><small>Black Orchid</small></div>
+                <div class="mock__city city--gro">❄️<span>Groningen</span><small>Vrij district</small></div>
+                <div class="mock__map-legend">
+                  <span class="legend-item"><span class="dot dot--owned"></span>Jouw gang</span>
+                  <span class="legend-item"><span class="dot dot--enemy"></span>Vijand</span>
+                  <span class="legend-item"><span class="dot dot--war"></span>Oorlog</span>
+                  <span class="legend-item"><span class="dot dot--free"></span>Vrij</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="screenshot-card__caption">Territoriumkaart</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GANGS -->
+  <section class="gangs section" id="gangs">
+    <div class="container">
+      <h2 class="section__title">Kies je <span class="accent">Gang</span></h2>
+      <p class="section__sub">Elke speelstijl heeft haar eigen crew. Waar hoor jij thuis, sis?</p>
+      <div class="gangs__grid">
+        <div class="gang-card gang--velvet">
+          <div class="gang-card__emblem">💜</div>
+          <h3>Velvet Cartel</h3>
+          <p class="gang-card__city">Amsterdam</p>
+          <p>De machtigste en meest gevreesde gang van Baddie. Strak, gevaarlijk en altijd on point. Voor de girls die loyaliteit boven alles zetten.</p>
+          <div class="gang-card__tags">
+            <span>Territorium</span><span>Politiek</span><span>Geld</span>
+          </div>
+        </div>
+        <div class="gang-card gang--scarlet">
+          <div class="gang-card__emblem">🌹</div>
+          <h3>Scarlet Queens</h3>
+          <p class="gang-card__city">Rotterdam</p>
+          <p>De havenkoninginnen. Smokkelaars en businesswomen die alles controleren wat in- en uitkomt. Rijkste gang qua cashflow.</p>
+          <div class="gang-card__tags">
+            <span>Smokkel</span><span>Business</span><span>Cash</span>
+          </div>
+        </div>
+        <div class="gang-card gang--black">
+          <div class="gang-card__emblem">🖤</div>
+          <h3>Black Orchid</h3>
+          <p class="gang-card__city">Eindhoven</p>
+          <p>Hackers, fraudeurs en social engineers. Opereren vanuit de schaduw. Weinig leden, enorme invloed. Voor de slimme strategisten.</p>
+          <div class="gang-card__tags">
+            <span>Hacking</span><span>Fraude</span><span>Spionage</span>
+          </div>
+        </div>
+        <div class="gang-card gang--pink">
+          <div class="gang-card__emblem">🩷</div>
+          <h3>Pink Pistols</h3>
+          <p class="gang-card__city">Den Haag</p>
+          <p>Gewapend en gevaarlijk – maar altijd fabulous. Gespecialiseerd in gewapende conflicten en het beschermen van territorium.</p>
+          <div class="gang-card__tags">
+            <span>Geweld</span><span>Bescherming</span><span>Oorlog</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <h2 class="section__title">Wat zeggen de <span class="accent">Baddies</span>?</h2>
+      <div class="testimonials__grid">
+        <div class="testimonial">
+          <p>"Baddie is het enige spel waar ik echt niet mee kan stoppen. De gangoorlog van vorig weekend was insane – 8 uur non-stop drama. Absolutely loved it."</p>
+          <div class="testimonial__author">— QueenB_020, Queen · Amsterdam</div>
+        </div>
+        <div class="testimonial">
+          <p>"Begon als een unknown, nu run ik een gang van 50+ girls. De community hier is unmatched. Beste beslissing ooit om te joinen, sis."</p>
+          <div class="testimonial__author">— GlossGirl_R, Boss · Rotterdam</div>
+        </div>
+        <div class="testimonial">
+          <p>"Het territoriumsysteem is next level. Elk district voelt waardevol aan. Elke aanval is een politieke zet. Baddie is schaak maar dan met girls en geld."</p>
+          <div class="testimonial__author">— VelvetVixen_NL, Capo · Den Haag</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section class="register section" id="register">
+    <div class="container">
+      <div class="register__box">
+        <div class="register__devil">😈</div>
+        <h2>Ready to be a Baddie?</h2>
+        <p>Gratis registratie. Geen download. Begin in 60 seconden.</p>
+        <form class="register__form" onsubmit="handleRegister(event)">
+          <input type="text" placeholder="Jouw Baddie username" required autocomplete="off" />
+          <input type="email" placeholder="E-mailadres" required autocomplete="off" />
+          <input type="password" placeholder="Wachtwoord" required />
+          <button type="submit" class="btn btn--primary">Join the Gang →</button>
+        </form>
+        <p class="register__terms">Door je te registreren ga je akkoord met de <a href="#">Algemene Voorwaarden</a> en het <a href="#">Privacybeleid</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="logo-b">𝔅</span>addie
+          <p>Het originele Nederlandse girl gang browser game. Gratis spelen, voor altijd heersen.</p>
+        </div>
+        <div class="footer__links">
+          <div>
+            <strong>Game</strong>
+            <a href="#">Features</a>
+            <a href="#">Gangs</a>
+            <a href="#">Ranglijst</a>
+            <a href="#">Nieuws</a>
+          </div>
+          <div>
+            <strong>Community</strong>
+            <a href="#">Forum</a>
+            <a href="#">Discord</a>
+            <a href="#">Instagram</a>
+            <a href="#">Handleiding</a>
+          </div>
+          <div>
+            <strong>Support</strong>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+            <a href="#">Bugreport</a>
+            <a href="#">Premium</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Baddie – Alle rechten voorbehouden.</p>
+        <p>Baddie is fictie. Alle namen, steden en gebeurtenissen zijn verzonnen voor entertainment.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
