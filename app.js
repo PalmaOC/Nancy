@@ -1,33 +1,30 @@
-// Bulletstar.nl – Landing page interactions
+// Baddie.nl – Landing page interactions
 
 // ── Nav scroll effect ──────────────────────────────────────
 const nav = document.querySelector('.nav');
 
 window.addEventListener('scroll', () => {
   nav.style.borderBottomColor = window.scrollY > 10
-    ? 'rgba(201,162,39,.25)'
-    : 'rgba(42,42,42,1)';
+    ? 'rgba(255, 45, 138, 0.3)'
+    : 'rgba(180, 92, 255, 0.2)';
 }, { passive: true });
 
 // ── Smooth reveal on scroll ────────────────────────────────
 const revealEls = document.querySelectorAll(
-  '.feature-card, .step, .faction-card, .testimonial, .screenshot-card'
+  '.feature-card, .step, .baddie-card, .review-card, .mock-card'
 );
 
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
+      entry.target.classList.add('revealed');
       observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.1 });
 
 revealEls.forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(24px)';
-  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  el.classList.add('reveal-ready');
   observer.observe(el);
 });
 
@@ -36,23 +33,20 @@ function handleRegister(e) {
   e.preventDefault();
 
   const btn = e.target.querySelector('button[type="submit"]');
-  const originalText = btn.textContent;
 
   btn.disabled = true;
-  btn.textContent = 'Account aanmaken...';
-  btn.style.opacity = '.7';
+  btn.textContent = 'Jouw Baddie wordt aangemaakt... 💅';
+  btn.style.opacity = '.75';
 
-  // Simulate async – replace with real API call
   setTimeout(() => {
-    btn.textContent = '✓ Welkom bij Bulletstar!';
-    btn.style.background = '#27ae60';
-    btn.style.borderColor = '#27ae60';
+    btn.textContent = '✨ Welkom bij Baddie.nl! Je glow-up begint nu!';
+    btn.style.background = 'linear-gradient(135deg, #27ae60, #1e8449)';
     btn.style.opacity = '1';
 
     e.target.querySelectorAll('input').forEach(input => {
       input.disabled = true;
     });
-  }, 1200);
+  }, 1400);
 }
 
 // ── Stat counter animation ─────────────────────────────────
@@ -67,9 +61,12 @@ const countObserver = new IntersectionObserver((entries) => {
     const match = raw.match(/[\d.]+/);
     if (!match) return;
 
-    const target = parseFloat(match[0].replace('.', ''));
+    const numStr = match[0];
+    const hasDotThousands = numStr.includes('.') && numStr.split('.')[1].length === 3;
+    const target = hasDotThousands
+      ? parseInt(numStr.replace('.', ''), 10)
+      : parseFloat(numStr);
     const suffix = raw.replace(/[\d.]+/, '');
-    const isK = raw.includes('.');
     const duration = 1800;
     const start = performance.now();
 
@@ -78,11 +75,9 @@ const countObserver = new IntersectionObserver((entries) => {
       const eased = 1 - Math.pow(1 - progress, 3);
       const value = Math.floor(eased * target);
 
-      if (isK) {
-        el.textContent = (value / 1000).toFixed(1).replace('.', '.') + suffix;
-      } else {
-        el.textContent = value.toLocaleString('nl-NL') + suffix;
-      }
+      el.textContent = hasDotThousands
+        ? value.toLocaleString('nl-NL') + suffix
+        : value + suffix;
 
       if (progress < 1) requestAnimationFrame(tick);
     };
@@ -92,4 +87,9 @@ const countObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.5 });
 
-statNums.forEach(el => countObserver.observe(el));
+statNums.forEach(el => {
+  // Skip non-numeric stats (like ∞)
+  if (/\d/.test(el.textContent)) {
+    countObserver.observe(el);
+  }
+});

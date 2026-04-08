@@ -3,332 +3,404 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bulletstar.nl – De Nederlandse Maffia MMORPG</title>
-  <meta name="description" content="Bulletstar.nl – Bouw je criminele imperium op in het meest verslavende Nederlandse maffia MMORPG. Sluit je aan bij duizenden spelers. Gratis spelen." />
+  <title>Baddie.nl – Verover de Wereld van de Baddies</title>
+  <meta name="description" content="Baddie.nl – Het hilarische social game voor girls &amp; gays. Bomvol glucosevaders, glow-ups, humor en strategie. Bouw je imperium en word de ultieme Baddie." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Fredoka+One&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- FLOATING EMOJIS -->
+  <div class="float-rain" aria-hidden="true">
+    <span class="floatie">💅</span>
+    <span class="floatie">💸</span>
+    <span class="floatie">👑</span>
+    <span class="floatie">💋</span>
+    <span class="floatie">✨</span>
+    <span class="floatie">💅</span>
+    <span class="floatie">💸</span>
+    <span class="floatie">👠</span>
+  </div>
+
   <!-- NAV -->
   <nav class="nav">
     <div class="nav__inner">
-      <a href="#" class="nav__logo">
-        <span class="logo-star">★</span> Bulletstar
-      </a>
-      <ul class="nav__links">
-        <li><a href="#features">Features</a></li>
+      <ul class="nav__links nav__links--left">
+        <li><a href="#features">Het Spel</a></li>
         <li><a href="#hoe-het-werkt">Hoe het werkt</a></li>
-        <li><a href="#screenshots">Gameplay</a></li>
-        <li><a href="#factions">Facties</a></li>
       </ul>
-      <a href="#register" class="btn btn--nav">Speel Gratis</a>
+      <a href="#" class="nav__logo" aria-label="Baddie">
+        <span class="logo-text">Baddie</span>
+        <span class="logo-horns" aria-hidden="true"></span>
+      </a>
+      <ul class="nav__links nav__links--right">
+        <li><a href="#baddies">De Baddies</a></li>
+        <li><a href="#register" class="nav__cta">Speel Gratis</a></li>
+      </ul>
     </div>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <div class="hero__badge">🇳🇱 NETHERLANDS #1 MAFIA MMORPG</div>
-      <h1 class="hero__title">Stijg op. <br /><span class="accent">Heers over</span> de straat.</h1>
-      <p class="hero__sub">
-        Begin als een simpele loper in de Amsterdamse onderwereld.<br />
-        Bouw een crimineel imperium op, sluit allianties,<br />
-        verraad iedereen en laat jouw naam sidderen door heel Nederland.
-      </p>
-      <div class="hero__cta">
-        <a href="#register" class="btn btn--primary">Begin Nu – Gratis</a>
-        <a href="#hoe-het-werkt" class="btn btn--ghost">Hoe werkt het?</a>
-      </div>
-      <div class="hero__stats">
-        <div class="stat">
-          <span class="stat__num">12.400+</span>
-          <span class="stat__label">Actieve Spelers</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num">350+</span>
-          <span class="stat__label">Actieve Families</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num">24/7</span>
-          <span class="stat__label">Online wereld</span>
-        </div>
+    <!-- floating bills -->
+    <div class="bills" aria-hidden="true">
+      <span class="bill bill-1">💵</span>
+      <span class="bill bill-2">💵</span>
+      <span class="bill bill-3">💵</span>
+      <span class="bill bill-4">💵</span>
+      <span class="bill bill-5">💵</span>
+      <span class="bill bill-6">💵</span>
+    </div>
+    <!-- left character -->
+    <div class="hero__char hero__char--left" aria-hidden="true">
+      <div class="char-blob char-blob--blonde">
+        <div class="char-face">💁‍♀️</div>
       </div>
     </div>
-    <div class="hero__scroll-hint">↓ Scroll verder</div>
+    <!-- center content -->
+    <div class="hero__content">
+      <div class="hero__logo-wrap">
+        <span class="hero__logo-text">Baddie</span>
+      </div>
+      <h1 class="hero__tagline">Het spel voor Baddies</h1>
+      <p class="hero__sub">
+        Bomvol glucosevaders, humor, actie &amp; strategie.<br />
+        100% delulu — speciaal voor girls &amp; gays.
+      </p>
+      <a href="#register" class="btn btn--hero">Meld je gratis aan</a>
+      <p class="hero__login">Ben je al lid? <a href="#register">Login</a></p>
+      <div class="hero__app-badges">
+        <a href="#" class="app-badge app-badge--apple">
+          <span class="app-badge__icon">🍎</span>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a href="#" class="app-badge app-badge--google">
+          <span class="app-badge__icon">▶</span>
+          <span><small>GET IT ON</small>Google Play</span>
+        </a>
+      </div>
+    </div>
+    <!-- right character -->
+    <div class="hero__char hero__char--right" aria-hidden="true">
+      <div class="char-blob char-blob--dark">
+        <div class="char-face">😈</div>
+      </div>
+    </div>
   </header>
 
   <!-- TICKER -->
   <div class="ticker">
     <div class="ticker__track">
-      <span>💀 Zandman_NL heeft Don Peppino geëlimineerd &nbsp;·&nbsp;</span>
-      <span>💰 Familie "De Mokum Wolves" veroverde Rotterdam &nbsp;·&nbsp;</span>
-      <span>🔫 Grootse heist: €4.800.000 buitgemaakt op Schiphol &nbsp;·&nbsp;</span>
-      <span>👑 ShadowKing bereikt rang "Don" &nbsp;·&nbsp;</span>
-      <span>🚔 Politie-inval op Wallen – 3 spelers opgepakt &nbsp;·&nbsp;</span>
-      <span>💀 Zandman_NL heeft Don Peppino geëlimineerd &nbsp;·&nbsp;</span>
-      <span>💰 Familie "De Mokum Wolves" veroverde Rotterdam &nbsp;·&nbsp;</span>
-      <span>🔫 Grootse heist: €4.800.000 buitgemaakt op Schiphol &nbsp;·&nbsp;</span>
-      <span>👑 ShadowKing bereikt rang "Don" &nbsp;·&nbsp;</span>
-      <span>🚔 Politie-inval op Wallen – 3 spelers opgepakt &nbsp;·&nbsp;</span>
+      <span>💅 BaddieBrenda heeft een glucosevader gevangen in Amsterdam &nbsp;·&nbsp;</span>
+      <span>👑 GlowUpGirlNL bereikt niveau "Iconic" &nbsp;·&nbsp;</span>
+      <span>💸 FlexQueen veroverde de Upper East Side van Utrecht &nbsp;·&nbsp;</span>
+      <span>✨ SassySteph opent haar 5e beauty-imperium &nbsp;·&nbsp;</span>
+      <span>💋 DramaQueen_020 wint de Baddie-verkiezing van Rotterdam &nbsp;·&nbsp;</span>
+      <span>💅 BaddieBrenda heeft een glucosevader gevangen in Amsterdam &nbsp;·&nbsp;</span>
+      <span>👑 GlowUpGirlNL bereikt niveau "Iconic" &nbsp;·&nbsp;</span>
+      <span>💸 FlexQueen veroverde de Upper East Side van Utrecht &nbsp;·&nbsp;</span>
+      <span>✨ SassySteph opent haar 5e beauty-imperium &nbsp;·&nbsp;</span>
+      <span>💋 DramaQueen_020 wint de Baddie-verkiezing van Rotterdam &nbsp;·&nbsp;</span>
     </div>
   </div>
 
   <!-- FEATURES -->
   <section class="features section" id="features">
     <div class="container">
-      <h2 class="section__title">Alles wat een echte crimineel nodig heeft</h2>
-      <p class="section__sub">Een browser-based MMORPG zonder downloads. Speel overal, altijd.</p>
+      <h2 class="section__title">Alles Wat Een Echte <span class="accent">Baddie</span> Nodig Heeft</h2>
+      <p class="section__sub">Het enige spel waarbij "delulu" de enige oplossing is.</p>
       <div class="features__grid">
         <div class="feature-card">
-          <div class="feature-card__icon">🏙️</div>
-          <h3>Levende Onderwereld</h3>
-          <p>Van de Amsterdamse grachten tot de Rotterdamse havens – elk district heeft zijn eigen macht­hebbers, economie en gevaren.</p>
+          <div class="feature-card__icon">💸</div>
+          <h3>Glucosevaders Vangen</h3>
+          <p>Gebruik je charme, strategie en een killer outfit om glucosevaders te veroveren. Ze financieren jouw imperium — jij beslist over de rest.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">🤝</div>
-          <h3>Families & Allianties</h3>
-          <p>Richt je eigen familie op of sluit je aan bij een gevestigde organisatie. Loyaliteit betaalt – maar verraad loont soms meer.</p>
+          <div class="feature-card__icon">✨</div>
+          <h3>Glow-Up Systeem</h3>
+          <p>Van "werk-in-uitvoering" naar "absoluut iconic". Upgrade je skills — beauty, business, charisma en drama — en klim op de Baddie-ranglijst.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">💼</div>
-          <h3>Criminele Businesses</h3>
-          <p>Drugs­labs, wapenhandel, stromannen en casino's. Bouw een imperium dat geld genereert terwijl jij slaapt.</p>
+          <div class="feature-card__icon">👑</div>
+          <h3>Bouw Je Imperium</h3>
+          <p>Open nagelstudio's, beauty-bars en fashion boutiques. Zet je rivalen buitenspel met pure hoofdpijn én goede cheekbones.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">🔫</div>
-          <h3>Strategische Gevechten</h3>
-          <p>Plan overvallen, liquideer rivalen en organiseer drive-bys. Elke beslissing heeft consequenties.</p>
+          <div class="feature-card__icon">🎭</div>
+          <h3>Drama &amp; Strategie</h3>
+          <p>Gossip, allianties, betrayal en plottwists. Elke keuze heeft gevolgen. Speel het slim — of speel het extra.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">👯</div>
+          <h3>Squads &amp; Allianties</h3>
+          <p>Richt je eigen Baddie Squad op, sluit allianties met andere girls &amp; gays en domineer samen de ranglijst.</p>
         </div>
         <div class="feature-card">
           <div class="feature-card__icon">🗺️</div>
-          <h3>Territoriumbeheer</h3>
-          <p>Vecht om districten, hef belasting op andere spelers en bescherm je eigen grond met geweld of diplomatie.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">📈</div>
-          <h3>Rangsysteem</h3>
-          <p>Van Straatjongen tot Parrain – 12 rangen, elk met unieke privileges, wapens en respect op de straat.</p>
+          <h3>Verover de Kaart</h3>
+          <p>Van de Amsterdamse grachtengordel tot de Rotterdamse scene — elk district heeft z'n eigen smaak, drama en glucosevader-dichtheid.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- HOE HET WERKT -->
+  <!-- HOW IT WORKS -->
   <section class="how section" id="hoe-het-werkt">
     <div class="container">
-      <h2 class="section__title">Van nobody naar <span class="accent">Don</span></h2>
-      <p class="section__sub">Vier stappen naar de top van de criminele ladder.</p>
+      <h2 class="section__title">Jouw Reis Van <span class="accent-script">Nobody</span> Naar <span class="accent-script">Iconic</span></h2>
+      <p class="section__sub">Vier stappen naar de top van de Baddie-wereld.</p>
       <div class="how__steps">
         <div class="step">
           <div class="step__num">01</div>
-          <h3>Registreer</h3>
-          <p>Maak een gratis account aan in minder dan 60 seconden. Geen download, geen creditcard.</p>
+          <div class="step__icon">💅</div>
+          <h3>Maak Je Baddie Aan</h3>
+          <p>Kies je look, je naam en je startstad. Geen creditcard, geen download — gewoon pure energie.</p>
         </div>
         <div class="step__arrow">→</div>
         <div class="step">
           <div class="step__num">02</div>
-          <h3>Kies je pad</h3>
-          <p>Bepaal je startstad en specialisatie: hitman, smokkelaar, hacker of zakenman.</p>
+          <div class="step__icon">✨</div>
+          <h3>Train Je Skills</h3>
+          <p>Beauty, business, charisma en drama. Hoe meer je traint, hoe hoger je scoort bij glucosevaders én rivalen.</p>
         </div>
         <div class="step__arrow">→</div>
         <div class="step">
           <div class="step__num">03</div>
-          <h3>Bouw je netwerk</h3>
-          <p>Sluit je aan bij een familie, verdien respect en breid je invloed uit over de steden.</p>
+          <div class="step__icon">💸</div>
+          <h3>Bouw Je Imperium</h3>
+          <p>Open businesses, verover wijken en bouw een netwerk van squads, allianties en goed-betaalde glucosevaders.</p>
         </div>
         <div class="step__arrow">→</div>
         <div class="step">
           <div class="step__num">04</div>
-          <h3>Heers</h3>
-          <p>Elimineer concurrenten, beheers de economie en schrijf jouw naam in de geschiedenis van Bulletstar.</p>
+          <div class="step__icon">👑</div>
+          <h3>Heers Als Icon</h3>
+          <p>Klim naar de top van de ranglijst, organiseer Baddie-evenementen en schrijf je naam in de geschiedenis.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SCREENSHOTS / GAMEPLAY PREVIEW -->
-  <section class="screenshots section" id="screenshots">
+  <!-- BADDIE TYPES / CHARACTERS -->
+  <section class="baddies section" id="baddies">
     <div class="container">
-      <h2 class="section__title">Een blik in de onderwereld</h2>
-      <p class="section__sub">Browser-based gameplay, volledig in het Nederlands.</p>
-      <div class="screenshots__grid">
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
+      <h2 class="section__title">Welke Baddie Ben Jij?</h2>
+      <p class="section__sub">Kies je speelstijl — of doe gewoon alles tegelijk, want meer is meer.</p>
+      <div class="baddies__grid">
+
+        <div class="baddie-card baddie--glam">
+          <div class="baddie-card__emoji">💄</div>
+          <h3>The Glam Queen</h3>
+          <p class="baddie-card__vibe">Vibe: schitteren tot iedereen blind is</p>
+          <p>Jij wint niet met strategie, jij wint met aanwezigheid. Eén blik en glucosevaders betalen alles. Hoge beauty-stats, onverslaanbaar op social events.</p>
+          <div class="baddie-card__tags">
+            <span>Beauty</span><span>Charisma</span><span>Drama</span>
+          </div>
+        </div>
+
+        <div class="baddie-card baddie--boss">
+          <div class="baddie-card__emoji">💼</div>
+          <h3>The Boss Babe</h3>
+          <p class="baddie-card__vibe">Vibe: CEO in de dag, legend in de nacht</p>
+          <p>Jij bouwt het imperium terwijl anderen slapen. Business-IQ door het dak, impeccable planning en altijd twee stappen voor op iedereen.</p>
+          <div class="baddie-card__tags">
+            <span>Business</span><span>Strategie</span><span>Rijk</span>
+          </div>
+        </div>
+
+        <div class="baddie-card baddie--drama">
+          <div class="baddie-card__emoji">🎭</div>
+          <h3>The Drama Queen</h3>
+          <p class="baddie-card__vibe">Vibe: als er geen drama is, maak je het</p>
+          <p>Jij draait het spel op zijn kop met plot twists, betrayal en impeccable timing. Niemand ziet jouw zetten aankomen — en dat is precies de bedoeling.</p>
+          <div class="baddie-card__tags">
+            <span>Drama</span><span>Manipulatie</span><span>Chaos</span>
+          </div>
+        </div>
+
+        <div class="baddie-card baddie--gay">
+          <div class="baddie-card__emoji">🌈</div>
+          <h3>The Gay Icon</h3>
+          <p class="baddie-card__vibe">Vibe: niet alleen een Baddie, maar een legende</p>
+          <p>Jij bent de glue van elke squad, de life of every party en de enige die zowel glucosevaders als de hele dancefloor in je zak hebt. Onverslaanbaar.</p>
+          <div class="baddie-card__tags">
+            <span>Iconic</span><span>Squad Goals</span><span>Vibes</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME PREVIEW / UI MOCKUP -->
+  <section class="preview section" id="preview">
+    <div class="container">
+      <h2 class="section__title">Een Blik in de <span class="accent">Baddie-Wereld</span></h2>
+      <p class="section__sub">Browser-based gameplay — speel overal, altijd, geen download nodig.</p>
+      <div class="preview__grid">
+
+        <!-- Dashboard mockup -->
+        <div class="mock-card">
+          <div class="mock-card__browser">
             <div class="mock__header">
               <span class="mock__dot red"></span>
               <span class="mock__dot yellow"></span>
               <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Dashboard</span>
+              <span class="mock__title">Baddie.nl – Mijn Dashboard</span>
             </div>
             <div class="mock__body">
               <div class="mock__sidebar">
-                <div class="mock__nav-item active">🏠 Dashboard</div>
-                <div class="mock__nav-item">🔫 Acties</div>
-                <div class="mock__nav-item">💰 Crimineel</div>
-                <div class="mock__nav-item">👥 Familie</div>
+                <div class="mock__nav-item active">✨ Dashboard</div>
+                <div class="mock__nav-item">💅 Glow-Up</div>
+                <div class="mock__nav-item">💸 Glucose</div>
+                <div class="mock__nav-item">👯 Squad</div>
                 <div class="mock__nav-item">🗺️ Kaart</div>
-                <div class="mock__nav-item">📬 Berichten</div>
+                <div class="mock__nav-item">💬 Drama Feed</div>
               </div>
               <div class="mock__main">
                 <div class="mock__profile-row">
-                  <div class="mock__avatar">BS</div>
+                  <div class="mock__avatar">BB</div>
                   <div>
-                    <div class="mock__username">BlackSerpent</div>
-                    <div class="mock__rank">⭐ Onderboss &nbsp;·&nbsp; Amsterdam</div>
+                    <div class="mock__username">BaddieBrenda ✨</div>
+                    <div class="mock__rank">💄 Glam Queen · Amsterdam</div>
                   </div>
-                  <div class="mock__cash">€ 2.847.500</div>
+                  <div class="mock__cash">€ 847.500</div>
                 </div>
                 <div class="mock__bars">
-                  <div class="mock__bar-label">Respect <span>7.840 / 10.000</span></div>
-                  <div class="mock__bar"><div class="mock__bar-fill" style="width:78%"></div></div>
-                  <div class="mock__bar-label">Energie <span>72 / 100</span></div>
-                  <div class="mock__bar"><div class="mock__bar-fill energy" style="width:72%"></div></div>
+                  <div class="mock__bar-label">Beauty <span>8.200 / 10.000</span></div>
+                  <div class="mock__bar"><div class="mock__bar-fill" style="width:82%"></div></div>
+                  <div class="mock__bar-label">Business <span>6.400 / 10.000</span></div>
+                  <div class="mock__bar"><div class="mock__bar-fill business" style="width:64%"></div></div>
+                  <div class="mock__bar-label">Drama <span>9.900 / 10.000</span></div>
+                  <div class="mock__bar"><div class="mock__bar-fill drama" style="width:99%"></div></div>
                 </div>
                 <div class="mock__events">
-                  <div class="mock__event">💀 Jij hebt Viper_030 geëlimineerd – +320 respect</div>
-                  <div class="mock__event">💰 Drugslab opbrengst: €180.000</div>
-                  <div class="mock__event">📬 Bericht van Don Corleone_NL</div>
+                  <div class="mock__event">✨ Nieuwe glucosevader veroverd – +€120.000</div>
+                  <div class="mock__event">👑 Level up! Je bereikt "Iconic" status</div>
+                  <div class="mock__event">💬 DramaQueen_020 stuurt een bedreiging</div>
                 </div>
               </div>
             </div>
           </div>
-          <p class="screenshot-card__caption">Persoonlijk dashboard</p>
+          <p class="mock-card__caption">Persoonlijk Baddie Dashboard</p>
         </div>
 
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
+        <!-- Map mockup -->
+        <div class="mock-card">
+          <div class="mock-card__browser">
             <div class="mock__header">
               <span class="mock__dot red"></span>
               <span class="mock__dot yellow"></span>
               <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Familieoverzicht</span>
-            </div>
-            <div class="mock__body">
-              <div class="mock__sidebar">
-                <div class="mock__nav-item">🏠 Dashboard</div>
-                <div class="mock__nav-item">🔫 Acties</div>
-                <div class="mock__nav-item">💰 Crimineel</div>
-                <div class="mock__nav-item active">👥 Familie</div>
-                <div class="mock__nav-item">🗺️ Kaart</div>
-                <div class="mock__nav-item">📬 Berichten</div>
-              </div>
-              <div class="mock__main">
-                <div class="mock__family-title">De Mokum Wolves 🐺</div>
-                <div class="mock__family-sub">Rang #1 &nbsp;·&nbsp; 48 leden &nbsp;·&nbsp; Amsterdam & Rotterdam</div>
-                <div class="mock__family-stats">
-                  <div class="mock__fstat"><span>💰</span> €18.4M familievermogen</div>
-                  <div class="mock__fstat"><span>🗺️</span> 6 districten in bezit</div>
-                  <div class="mock__fstat"><span>💀</span> 1.204 eliminaties</div>
-                </div>
-                <div class="mock__members">
-                  <div class="mock__member"><span class="mock__member-rank">Don</span> Corleone_NL</div>
-                  <div class="mock__member"><span class="mock__member-rank">Underboss</span> BlackSerpent</div>
-                  <div class="mock__member"><span class="mock__member-rank">Capo</span> Wolfpack_020</div>
-                  <div class="mock__member"><span class="mock__member-rank">Soldaat</span> GhostRide_R</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p class="screenshot-card__caption">Familiebeheer</p>
-        </div>
-
-        <div class="screenshot-card">
-          <div class="screenshot-card__mock">
-            <div class="mock__header">
-              <span class="mock__dot red"></span>
-              <span class="mock__dot yellow"></span>
-              <span class="mock__dot green"></span>
-              <span class="mock__title">Bulletstar – Kaart van Nederland</span>
+              <span class="mock__title">Baddie.nl – Veroverde Districten</span>
             </div>
             <div class="mock__body mock__body--map">
               <div class="mock__map">
-                <div class="mock__city city--ams">🏙️<span>Amsterdam</span><small>De Mokum Wolves</small></div>
-                <div class="mock__city city--rot">🏭<span>Rotterdam</span><small>Harbor Syndicate</small></div>
-                <div class="mock__city city--utr">🌿<span>Utrecht</span><small>Vrij district</small></div>
-                <div class="mock__city city--hag">⚖️<span>Den Haag</span><small>Gevecht gaande</small></div>
-                <div class="mock__city city--ein">🔧<span>Eindhoven</span><small>Steel Brotherhood</small></div>
-                <div class="mock__city city--gro">❄️<span>Groningen</span><small>Vrij district</small></div>
+                <div class="mock__city city--ams">💄<span>Amsterdam</span><small>Glam Queens</small></div>
+                <div class="mock__city city--rot">💼<span>Rotterdam</span><small>Boss Babes</small></div>
+                <div class="mock__city city--utr">✨<span>Utrecht</span><small>Vrij district</small></div>
+                <div class="mock__city city--hag">🎭<span>Den Haag</span><small>Strijd gaande</small></div>
+                <div class="mock__city city--ein">🌈<span>Eindhoven</span><small>Gay Icons</small></div>
+                <div class="mock__city city--gro">👑<span>Groningen</span><small>Vrij district</small></div>
                 <div class="mock__map-legend">
-                  <span class="legend-item"><span class="dot dot--owned"></span>Jouw familie</span>
-                  <span class="legend-item"><span class="dot dot--enemy"></span>Vijand</span>
-                  <span class="legend-item"><span class="dot dot--war"></span>Oorlog</span>
+                  <span class="legend-item"><span class="dot dot--owned"></span>Jouw squad</span>
+                  <span class="legend-item"><span class="dot dot--enemy"></span>Rivaal</span>
+                  <span class="legend-item"><span class="dot dot--war"></span>Strijd</span>
                   <span class="legend-item"><span class="dot dot--free"></span>Vrij</span>
                 </div>
               </div>
             </div>
           </div>
-          <p class="screenshot-card__caption">Territoriumkaart</p>
+          <p class="mock-card__caption">Baddie Territoriumkaart</p>
         </div>
+
+        <!-- Drama Feed mockup -->
+        <div class="mock-card">
+          <div class="mock-card__browser">
+            <div class="mock__header">
+              <span class="mock__dot red"></span>
+              <span class="mock__dot yellow"></span>
+              <span class="mock__dot green"></span>
+              <span class="mock__title">Baddie.nl – Drama Feed</span>
+            </div>
+            <div class="mock__body">
+              <div class="mock__sidebar">
+                <div class="mock__nav-item">✨ Dashboard</div>
+                <div class="mock__nav-item">💅 Glow-Up</div>
+                <div class="mock__nav-item">💸 Glucose</div>
+                <div class="mock__nav-item">👯 Squad</div>
+                <div class="mock__nav-item">🗺️ Kaart</div>
+                <div class="mock__nav-item active">💬 Drama Feed</div>
+              </div>
+              <div class="mock__main">
+                <div class="mock__drama-title">🔥 Trending Drama</div>
+                <div class="mock__drama-items">
+                  <div class="mock__drama-item hot">
+                    <span class="drama__tag hot">🔥 HEET</span>
+                    <p>FlexQueen beschuldigt GlowUp_NL van het stelen van haar glucosevader</p>
+                    <small>847 reacties · 2 min geleden</small>
+                  </div>
+                  <div class="mock__drama-item">
+                    <span class="drama__tag">👀 OMG</span>
+                    <p>SassySteph onthult: "Ik heb 3 Baddie squads tegelijk bestuurd"</p>
+                    <small>312 reacties · 14 min geleden</small>
+                  </div>
+                  <div class="mock__drama-item">
+                    <span class="drama__tag">💅 TEA</span>
+                    <p>Nieuwe glucosevader gesignaleerd in Den Haag — wie claimt hem eerst?</p>
+                    <small>521 reacties · 28 min geleden</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="mock-card__caption">De Drama Feed</p>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- FACTIONS -->
-  <section class="factions section" id="factions">
+  <!-- COMMUNITY / SOCIAL PROOF -->
+  <section class="community section" id="community">
     <div class="container">
-      <h2 class="section__title">Kies je factie</h2>
-      <p class="section__sub">Elke speelstijl heeft zijn eigen organisatie. Waar hoor jij thuis?</p>
-      <div class="factions__grid">
-        <div class="faction-card faction--wolves">
-          <div class="faction-card__emblem">🐺</div>
-          <h3>De Mokum Wolves</h3>
-          <p class="faction-card__city">Amsterdam</p>
-          <p>De oudste en machtigste familie van Bulletstar. Strak georganiseerd, genadeloos efficiënt. Voor spelers die loyaliteit boven alles stellen.</p>
-          <div class="faction-card__tags">
-            <span>Territorium</span><span>Politiek</span><span>Handel</span>
+      <h2 class="section__title">Wat Zeggen de <span class="accent">Baddies?</span></h2>
+      <p class="section__sub">Echte reviews van echte icons.</p>
+      <div class="community__grid">
+        <div class="review-card">
+          <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+          <p>"Ik ben letterlijk niet meer gestopt met spelen. Mijn glucosevader geeft me al drie keer per dag geld en ik heb een heel district veroverd. 10/10 delulu."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">BB</div>
+            <div>
+              <strong>BaddieBrenda</strong>
+              <span>💄 Glam Queen · Amsterdam</span>
+            </div>
           </div>
         </div>
-        <div class="faction-card faction--harbor">
-          <div class="faction-card__emblem">⚓</div>
-          <h3>Harbor Syndicate</h3>
-          <p class="faction-card__city">Rotterdam</p>
-          <p>Smokkelaars en haven­criminelen die de import en export van alles wat verboden is controleren. Rijkste factie qua cashflow.</p>
-          <div class="faction-card__tags">
-            <span>Smokkel</span><span>Handel</span><span>Export</span>
+        <div class="review-card">
+          <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+          <p>"Als gay man had ik nooit gedacht dat ik een spel zou vinden dat zo voor mij gemaakt lijkt. Ik ben de Gay Icon van Rotterdam en niemand pakt dat af."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">GI</div>
+            <div>
+              <strong>GayIcon_010</strong>
+              <span>🌈 Gay Icon · Rotterdam</span>
+            </div>
           </div>
         </div>
-        <div class="faction-card faction--steel">
-          <div class="faction-card__emblem">⚙️</div>
-          <h3>Steel Brotherhood</h3>
-          <p class="faction-card__city">Eindhoven</p>
-          <p>Voormalige motorclub die uitgroeide tot een crimineel machtsblok. Gespecialiseerd in wapenhandel en gewapende conflicten.</p>
-          <div class="faction-card__tags">
-            <span>Wapens</span><span>Geweld</span><span>Oorlog</span>
+        <div class="review-card">
+          <div class="review-card__stars">⭐⭐⭐⭐⭐</div>
+          <p>"De drama feed is het beste wat me ooit is overkomen. Ik heb drie allianties verraden, een glucosevader gestolen EN de ranglijst gewonnen. Iconic."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">DQ</div>
+            <div>
+              <strong>DramaQueen_020</strong>
+              <span>🎭 Drama Queen · Den Haag</span>
+            </div>
           </div>
-        </div>
-        <div class="faction-card faction--ghost">
-          <div class="faction-card__emblem">👻</div>
-          <h3>Ghost Network</h3>
-          <p class="faction-card__city">Den Haag</p>
-          <p>Hackers, fraudeurs en informanten. Opereren vanuit de schaduw. Weinig leden, enorme invloed. Voor de sluwe strategen.</p>
-          <div class="faction-card__tags">
-            <span>Hacking</span><span>Fraude</span><span>Spionage</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SOCIAL PROOF -->
-  <section class="testimonials section">
-    <div class="container">
-      <h2 class="section__title">Wat zeggen de spelers?</h2>
-      <div class="testimonials__grid">
-        <div class="testimonial">
-          <p>"Bulletstar is het enige spel waar ik echt niet meer mee kan stoppen. De familieoorlog van vorig weekend was episch – 6 uur lang."</p>
-          <div class="testimonial__author">— Zandman_NL, Don &nbsp;·&nbsp; Amsterdam</div>
-        </div>
-        <div class="testimonial">
-          <p>"Begon als niemand, nu leid ik een familie van 40 man. Nergens anders zo'n goede community als hier."</p>
-          <div class="testimonial__author">— Viper_030, Capo &nbsp;·&nbsp; Rotterdam</div>
-        </div>
-        <div class="testimonial">
-          <p>"Het territoriumsysteem is geniaal. Elk district voelt echt aan als waardevol bezit. Elke aanval is een politieke beslissing."</p>
-          <div class="testimonial__author">— ShadowKing, Underboss &nbsp;·&nbsp; Den Haag</div>
         </div>
       </div>
     </div>
@@ -338,55 +410,31 @@
   <section class="register section" id="register">
     <div class="container">
       <div class="register__box">
-        <h2>Klaar om je verhaal te schrijven?</h2>
-        <p>Gratis registratie. Geen download vereist. Begin in 60 seconden.</p>
+        <div class="register__sparkles" aria-hidden="true">✨ 😈 ✨</div>
+        <h2>Klaar Voor Jouw<br /><span class="accent-script">Ultieme Glow-Up?</span></h2>
+        <p>Gratis spelen · Geen download · 100% delulu energie</p>
         <form class="register__form" onsubmit="handleRegister(event)">
-          <input type="text" placeholder="Gebruikersnaam" required autocomplete="off" />
+          <input type="text" placeholder="Jouw Baddie-naam 💅" required autocomplete="off" />
           <input type="email" placeholder="E-mailadres" required autocomplete="off" />
-          <input type="password" placeholder="Wachtwoord" required />
-          <button type="submit" class="btn btn--primary">Account aanmaken →</button>
+          <input type="password" placeholder="Wachtwoord (min. 8 tekens)" required />
+          <button type="submit" class="btn btn--primary">Maak Mijn Baddie Aan →</button>
         </form>
-        <p class="register__terms">Door je te registreren ga je akkoord met de <a href="#">Algemene Voorwaarden</a> en het <a href="#">Privacybeleid</a>.</p>
+        <p class="register__terms">Door je te registreren ga je akkoord met de <a href="#">Algemene Voorwaarden</a> en het <a href="#">Privacybeleid</a>. Gratis te spelen. 13+</p>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <span class="logo-star">★</span> Bulletstar.nl
-          <p>Het originele Nederlandse maffia MMORPG. Speel gratis, heers voor eeuwig.</p>
-        </div>
-        <div class="footer__links">
-          <div>
-            <strong>Spel</strong>
-            <a href="#">Features</a>
-            <a href="#">Families</a>
-            <a href="#">Ranglijst</a>
-            <a href="#">Nieuws</a>
-          </div>
-          <div>
-            <strong>Community</strong>
-            <a href="#">Forum</a>
-            <a href="#">Discord</a>
-            <a href="#">Twitter / X</a>
-            <a href="#">Handleiding</a>
-          </div>
-          <div>
-            <strong>Support</strong>
-            <a href="#">Veelgestelde vragen</a>
-            <a href="#">Contact</a>
-            <a href="#">Bugreport</a>
-            <a href="#">Premium</a>
-          </div>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>&copy; 2026 Bulletstar.nl – Alle rechten voorbehouden.</p>
-        <p>Bulletstar.nl is fictie. Alle namen, steden en gebeurtenissen zijn verzonnen voor entertainment.</p>
-      </div>
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; 2026 Baddie</p>
+      <nav class="footer__nav">
+        <a href="#">🏠 Home</a>
+        <a href="#">💬 Support</a>
+        <a href="#">🤝 Affiliates</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </nav>
     </div>
   </footer>
 
